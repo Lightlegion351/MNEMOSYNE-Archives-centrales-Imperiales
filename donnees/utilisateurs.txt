@@ -10,7 +10,14 @@
 #  - Les lignes qui commencent par # sont ignorées.
 #  - L'identifiant ne tient pas compte des majuscules,
 #    le mot de passe si.
+#  - niveau « admin » : voit tous les niveaux et peut ajouter,
+#    modifier et supprimer des archives depuis le terminal
+#    (une clé d'accès GitHub est demandée à la première
+#    modification ; sans elle, rien ne peut être modifié).
 # ============================================================
+
+# --- ADMINISTRATION ---
+admin               ; archiviste-7   ; admin ; Administrateur des archives
 
 
 # --- HAUT COMMANDEMENT IMPÉRIAL ---

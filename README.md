@@ -22,7 +22,20 @@ donnees/
 
 Tout se modifie directement sur GitHub. Les changements apparaissent en ligne après une à deux minutes.
 
-## Ajouter une archive
+## Compte administrateur
+
+Le compte `admin` (niveau `admin` dans `utilisateurs.txt`) voit tous les niveaux et peut **ajouter, modifier et supprimer des archives directement depuis le terminal** : bouton « + Nouvelle archive » en haut, boutons « Modifier » et « Supprimer » sous chaque archive. Changer le niveau d'une archive la déplace dans le bon dossier.
+
+Le terminal enregistre les changements dans ce dépôt GitHub. À la première modification, il demande une **clé d'accès GitHub**, à créer une seule fois :
+
+1. Ouvrir https://github.com/settings/personal-access-tokens/new
+2. Repository access : **Only select repositories** → ce dépôt
+3. Repository permissions : **Contents → Read and write**
+4. Générer la clé et la coller dans le terminal
+
+La clé reste dans le navigateur, jamais dans le dépôt. Sans elle, le mot de passe admin ne permet de rien modifier.
+
+## Ajouter une archive à la main
 
 Dans le dossier du niveau voulu, **Add file → Create new file**, nommez-le `….txt` et écrivez :
 

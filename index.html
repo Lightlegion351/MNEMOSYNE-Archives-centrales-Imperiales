@@ -107,6 +107,18 @@ main{display:grid;grid-template-columns:minmax(280px,380px) 1fr;min-height:0}
 .doc .body{padding:10px 22px 24px;line-height:1.75;white-space:pre-wrap}
 .doc .body h3{margin:14px 0 2px;font-size:14px;letter-spacing:.15em;color:var(--hi)}
 .doc .actions{display:flex;gap:8px;padding:12px 22px;border-top:1px solid var(--line);flex-wrap:wrap}
+/* Administration */
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}
+.modal textarea{width:100%;min-height:300px;line-height:1.6;resize:vertical}
+.modal input,.modal select{width:100%}
+.modal .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.modal .msg{font-size:12px;min-height:1.4em;margin:6px 0}
+.modal .msg.ok{color:var(--txt)}.modal .msg.err{color:var(--l4)}
+.modal a{color:var(--txt)}
+.modal ol{margin:6px 0 12px;padding-left:20px;line-height:1.8;font-size:12px;color:var(--dim)}
+.modal ol b{color:var(--hi);font-weight:400}
+.adminbadge{color:var(--l2)}
+@media (max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
 .redact{background:#000;color:transparent;border:1px solid #222;padding:0 2px;cursor:help;user-select:none;position:relative}
 .redact:hover::after{content:attr(data-l);position:absolute;left:0;top:-20px;color:var(--l4);font-size:10px;white-space:nowrap;background:#000;padding:1px 5px;border:1px solid var(--l4)}
 .unredact{border-bottom:1px dashed currentColor}
@@ -145,6 +157,7 @@ code{color:var(--l2)}
   <header>
     <span class="brand glow">MNÉMOSYNE</span>
     <button id="btnLog" class="auth hidden">Journal</button>
+    <button id="btnNew" class="auth hidden">+ Nouvelle archive</button>
     <div class="who"><span id="whoUser">TERMINAL NON AUTHENTIFIÉ</span><span id="whoLvl"></span><button id="btnOut" class="danger auth">Déconnexion</button></div>
   </header>
   <main>
@@ -246,6 +259,13 @@ function caviarder(corps, niveau, max){
     return `[[${n}|` + "█".repeat(Math.max(4, Math.min(60, t.length))) + "]]"; });
 }
 let cacheArchives = null, cacheT = 0;
+const shaDe = {};            // chemin du dépôt -> sha (nécessaire pour modifier / supprimer)
+const MODIFS = new Map();    // modifications faites pendant la session (GitHub Pages met ~1 min à se mettre à jour)
+function appliquerModifs(liste){
+  const m = new Map(liste.map(a => [a.id, a]));
+  MODIFS.forEach((v, id) => v ? m.set(id, v) : m.delete(id));
+  return [...m.values()];
+}
 async function listerArchives(){
   if(cacheArchives && Date.now() - cacheT < 60000) return cacheArchives;
   // dépôt déduit de l'adresse : https://<compte>.github.io/<depot>/
@@ -254,16 +274,18 @@ async function listerArchives(){
   try{
     const r = await fetch(`https://api.github.com/repos/${compte}/${depot}/git/trees/HEAD?recursive=1`);
     if(!r.ok) throw 0;
-    chemins = (await r.json()).tree.filter(e => e.type === "blob").map(e => e.path);
+    const arbre = (await r.json()).tree.filter(e => e.type === "blob");
+    arbre.forEach(e => { shaDe[e.path] = e.sha; });
+    chemins = arbre.map(e => e.path);
   }catch(e){
-    if(cacheArchives) return cacheArchives;
+    if(cacheArchives) return appliquerModifs(cacheArchives);
     throw new Error("Impossible de lister les archives (GitHub limite à 60 lectures par heure). Réessayez dans quelques minutes.");
   }
   chemins = chemins.filter(p => p.startsWith("donnees/archives/") && /\.(txt|md)$/i.test(p))
                    .map(p => p.slice("donnees/archives/".length))
                    .filter(rel => !rel.split("/").some(s => s.startsWith("_") || s.startsWith(".")));
   const lus = await Promise.all(chemins.map(rel => lireFichier("donnees/archives/" + rel).then(t => analyserArchive(rel, t)).catch(() => null)));
-  cacheArchives = lus.filter(Boolean); cacheT = Date.now();
+  cacheArchives = appliquerModifs(lus.filter(Boolean)); cacheT = Date.now();
   return cacheArchives;
 }
 let sessionStatique = null;
@@ -273,9 +295,10 @@ async function apiStatique(path, opts){
   if(url.pathname.endsWith("/api/connexion")){
     const id = String(body.id||"").trim().toLowerCase(), mdp = String(body.mdp||"");
     const c = lignesTableau(await lireFichier("donnees/utilisateurs.txt").catch(() => "")).find(c => c.length >= 3 && c[0].toLowerCase() === id);
-    if(!c || c[1] !== mdp || !lireNiveau(c[2])) throw err(401, "Identifiant ou mot de passe invalide.");
-    const sc = await lireSceaux(); const lvl = lireNiveau(c[2]);
-    sessionStatique = {id: c[0], name: c[3] || c[0], lvl};
+    const estAdmin = !!c && c[2].toLowerCase() === "admin";
+    if(!c || c[1] !== mdp || (!estAdmin && !lireNiveau(c[2]))) throw err(401, "Identifiant ou mot de passe invalide.");
+    const sc = await lireSceaux(); const lvl = estAdmin ? Math.max(...sc.map(s => s.n)) : lireNiveau(c[2]);
+    sessionStatique = {id: c[0], name: c[3] || c[0], lvl, admin: estAdmin};
     return {jeton: "statique", user: sessionStatique, sceaux: sc.filter(s => s.n <= lvl), max: Math.max(...sc.map(s => s.n))};
   }
   if(url.pathname.endsWith("/api/deconnexion")){ sessionStatique = null; return {ok: true}; }
@@ -348,6 +371,8 @@ function enterApp(){
   $("whoUser").innerHTML = `<span class="user">${esc(user.name)}</span>`;
   $("whoLvl").innerHTML = `<span class="badge" style="color:${ink(L.color)}">${seal(L.n)} — ${esc(L.name)}</span>`;
   $("btnLog")?.classList.toggle("hidden", user.lvl < maxLvl);
+  $("btnNew").classList.toggle("hidden", !user.admin);
+  if(user.admin) $("whoLvl").innerHTML += ` <span class="badge adminbadge">ADMIN</span>`;
   tick(`Connecté : ${user.name} · ${seal(user.lvl)}`);
   showHub();
 }
@@ -443,7 +468,7 @@ async function renderView(){
   const bindBack = () => { $("btnMenu").onclick = showHub; };
   if(!currentId){
     v.innerHTML = back + `<div class="empty glow" style="margin-top:12vh">${esc(lv(curLevel).name)}<br>
-      <span style="font-size:12px">Aucune archive à ce niveau. Ajoutez des fichiers dans son dossier.</span></div>`;
+      <span style="font-size:12px">Aucune archive à ce niveau.${user.admin ? " Utilisez « + Nouvelle archive »." : ""}</span></div>`;
     bindBack(); return;
   }
   const want = currentId;
@@ -465,9 +490,11 @@ async function renderView(){
       ${d.tags ? `<div><span>ÉTIQUETTES </span>${esc(d.tags)}</div>` : ""}
     </div>
     <div class="body">${renderBody(d.body)}</div>
+    ${user.admin ? `<div class="actions"><button id="aEdit">Modifier</button><button id="aDel" class="danger">Supprimer</button></div>` : ""}
     <div class="band" style="background:${L.color};color:${bandInk(L.color)}">${esc(L.name)}</div>
   </article>`;
   v.scrollTop = 0; bindBack();
+  if(user.admin){ $("aEdit").onclick = () => editeur(d); $("aDel").onclick = () => suppression(d); }
   tick(`${user.name} · consultation — ${d.ref}`);
 }
 
@@ -486,6 +513,162 @@ $("modal").addEventListener("click", e => { if(e.target.id === "modal") closeMod
 document.addEventListener("keydown", e => { if(e.key === "Escape") closeModal(); });
 
 if(STATIQUE) $("btnLog").remove();   // pas de journal en mode page web
+$("btnNew").onclick = () => editeur(null);
+
+/* =====================================================================
+   ADMINISTRATION — écrit directement dans le dépôt GitHub
+   Le compte « admin » (niveau « admin » dans utilisateurs.txt) donne accès
+   aux boutons. L'écriture exige en plus une clé d'accès GitHub personnelle,
+   saisie une fois et gardée uniquement dans ce navigateur.
+   ===================================================================== */
+const CLE_GH = "mnemosyne_cle_github";
+let cleGH = null;
+try{ cleGH = localStorage.getItem(CLE_GH) || sessionStorage.getItem(CLE_GH); }catch(e){}
+function depotGH(){ return {compte: location.hostname.split(".")[0], depot: location.pathname.split("/")[1]}; }
+const cheminURL = p => p.split("/").map(encodeURIComponent).join("/");
+function b64(s){ let bin = ""; new TextEncoder().encode(s).forEach(b => bin += String.fromCharCode(b)); return btoa(bin); }
+async function gh(methode, route, corps){
+  const {compte, depot} = depotGH();
+  const r = await fetch(`https://api.github.com/repos/${compte}/${depot}${route}`, {
+    method: methode,
+    headers: {"Authorization": "Bearer " + cleGH, "Accept": "application/vnd.github+json", ...(corps ? {"Content-Type": "application/json"} : {})},
+    body: corps ? JSON.stringify(corps) : undefined
+  });
+  const data = await r.json().catch(() => ({}));
+  if(!r.ok){
+    if(r.status === 401){ oublierCle(); throw new Error("Clé GitHub refusée ou expirée. Saisissez-en une nouvelle."); }
+    if(r.status === 403 || r.status === 404) throw new Error("La clé GitHub n'a pas le droit d'écrire dans ce dépôt (vérifiez « Contents : Read and write »).");
+    if(r.status === 409 || r.status === 422) throw new Error("Le fichier a changé sur GitHub entre-temps. Revenez au menu puis réessayez.");
+    throw new Error("GitHub a répondu : " + (data.message || r.status));
+  }
+  return data;
+}
+function oublierCle(){ cleGH = null; try{ localStorage.removeItem(CLE_GH); sessionStorage.removeItem(CLE_GH); }catch(e){} }
+
+// demande la clé GitHub si elle manque ; rappelle suite() une fois validée
+function avecCle(suite){
+  if(cleGH) return suite();
+  const {compte, depot} = depotGH();
+  openModal(`<h3>CLÉ D'ACCÈS GITHUB</h3>
+    <div class="help">Pour enregistrer des archives, le terminal écrit directement dans le dépôt GitHub. Il lui faut une clé personnelle, à créer une seule fois :</div>
+    <ol>
+      <li>Ouvrez <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a></li>
+      <li>Nom : <b>MNÉMOSYNE</b> · Expiration : au choix</li>
+      <li>Repository access : <b>Only select repositories</b> → <b>${esc(depot)}</b></li>
+      <li>Permissions → Repository permissions → <b>Contents : Read and write</b></li>
+      <li>Generate token, puis copiez la clé (elle commence par <b>github_pat_</b>)</li>
+    </ol>
+    <div class="field"><label for="kVal">CLÉ GITHUB</label><input id="kVal" type="password" placeholder="github_pat_…" autocomplete="off"></div>
+    <label style="font-size:12px;color:var(--dim);display:flex;gap:8px;align-items:center"><input type="checkbox" id="kMem" checked style="width:auto"> Se souvenir sur cet appareil</label>
+    <div class="msg" id="kMsg"></div>
+    <div class="row"><button class="primary" id="kOk">Valider</button><button id="kNo">Annuler</button></div>
+    <div class="help" style="margin-top:14px">La clé reste dans ce navigateur : elle n'est jamais enregistrée dans le dépôt. Sans elle, le mot de passe admin ne permet pas de modifier les archives.</div>`);
+  $("kNo").onclick = closeModal;
+  $("kVal").focus();
+  const valider = async () => {
+    const v = $("kVal").value.trim(); if(!v) return;
+    $("kMsg").className = "msg"; $("kMsg").textContent = "Vérification…";
+    cleGH = v;
+    try{
+      const info = await gh("GET", "");
+      if(!info.permissions || !info.permissions.push) throw new Error("Cette clé peut lire le dépôt mais pas y écrire (« Contents : Read and write » requis).");
+      try{ (($("kMem").checked) ? localStorage : sessionStorage).setItem(CLE_GH, v); }catch(e){}
+      closeModal(); suite();
+    }catch(e){ cleGH = null; $("kMsg").className = "msg err"; $("kMsg").textContent = e.message; }
+  };
+  $("kOk").onclick = valider;
+  $("kVal").addEventListener("keydown", e => { if(e.key === "Enter") valider(); });
+}
+
+const RACINE = "donnees/archives/";
+const nettoyer = s => String(s || "").replace(/[\r\n]+/g, " ").trim();
+const nomFichier = s => nettoyer(s).replace(/[\\/:*?"<>|«»]/g, "").replace(/\s+/g, " ").trim().slice(0, 70);
+function dossierNiveau(n){
+  // réutilise le dossier existant « Niveau N - … », sinon en crée un
+  for(const p of Object.keys(shaDe)){
+    if(!p.startsWith(RACINE)) continue;
+    const parts = p.slice(RACINE.length).split("/");
+    if(parts.length > 1 && lireNiveau(parts[0]) === n) return parts[0];
+  }
+  const nom = lv(n).name.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  return `Niveau ${n} - ` + nom.charAt(0) + nom.slice(1).toLowerCase();
+}
+function contenuArchive(f){
+  return `---\nreference: ${nettoyer(f.ref)}\ntitre: ${nettoyer(f.title)}\ndate: ${nettoyer(f.date)}\nemetteur: ${nettoyer(f.author)}\netiquettes: ${nettoyer(f.tags)}\n---\n${f.body.replace(/\r\n?/g, "\n").replace(/\n+$/, "")}\n`;
+}
+
+function editeur(d){
+  avecCle(() => {
+    const neuf = !d;
+    const f = d || {ref: "", title: "", date: "", author: "", tags: "", level: curLevel || 1, body: "# OBJET\n"};
+    openModal(`<h3>${neuf ? "NOUVELLE ARCHIVE" : "MODIFIER L'ARCHIVE"}</h3>
+      <div class="grid2">
+        <div class="field"><label for="eRef">RÉFÉRENCE</label><input id="eRef" value="${esc(f.ref)}" placeholder="EMP-MIS-413-002"></div>
+        <div class="field"><label for="eLvl">NIVEAU DE SÉCURITÉ</label><select id="eLvl">${sceaux.map(l => `<option value="${l.n}" ${l.n === f.level ? "selected" : ""}>${seal(l.n)} — ${esc(l.name)}</option>`).join("")}</select></div>
+      </div>
+      <div class="field"><label for="eTitle">TITRE</label><input id="eTitle" value="${esc(f.title)}"></div>
+      <div class="grid2">
+        <div class="field"><label for="eDate">DATE</label><input id="eDate" value="${esc(f.date)}" placeholder="413.01.15"></div>
+        <div class="field"><label for="eAuth">ÉMETTEUR</label><input id="eAuth" value="${esc(f.author)}"></div>
+      </div>
+      <div class="field"><label for="eTags">ÉTIQUETTES</label><input id="eTags" value="${esc(f.tags)}" placeholder="mission, Héron"></div>
+      <div class="field"><label for="eBody">TEXTE</label><textarea id="eBody">${esc(f.body)}</textarea></div>
+      <div class="help"><code># TITRE</code> section · <code>**texte**</code> gras · <code>[[3|texte]]</code> lisible à partir du niveau 3 (barre noire en dessous ; au niveau le plus élevé, invisible pour les autres)</div>
+      <div class="msg" id="eMsg"></div>
+      <div class="row"><button class="primary" id="eSave">Enregistrer sur GitHub</button><button id="eNo">Annuler</button></div>`);
+    $("eNo").onclick = closeModal;
+    $("eSave").onclick = async () => {
+      const g = {ref: $("eRef").value, title: $("eTitle").value, date: $("eDate").value, author: $("eAuth").value,
+                 tags: $("eTags").value, level: +$("eLvl").value, body: $("eBody").value};
+      if(!nettoyer(g.title)){ $("eMsg").className = "msg err"; $("eMsg").textContent = "Le titre est obligatoire."; return; }
+      if(!nettoyer(g.ref)) g.ref = "ARC-" + Date.now().toString(36).toUpperCase();
+      $("eSave").disabled = true; $("eMsg").className = "msg"; $("eMsg").textContent = "Enregistrement sur GitHub…";
+      try{
+        const ancien = d ? RACINE + d.id : null;
+        let chemin = ancien;
+        if(!d || d.level !== g.level){
+          const fichier = d ? d.id.split("/").pop() : `${nomFichier(g.ref)} - ${nomFichier(g.title)}.txt`;
+          chemin = RACINE + dossierNiveau(g.level) + "/" + fichier;
+          for(let i = 2; shaDe[chemin] && chemin !== ancien; i++) chemin = chemin.replace(/( \(\d+\))?\.txt$/, ` (${i}).txt`);
+        }
+        const texte = contenuArchive(g);
+        const msg = (neuf ? "Ajoute" : "Modifie") + ` l'archive ${nettoyer(g.ref)} (niveau ${g.level})`;
+        const r = await gh("PUT", "/contents/" + cheminURL(chemin), {message: msg, content: b64(texte), ...(shaDe[chemin] ? {sha: shaDe[chemin]} : {})});
+        shaDe[chemin] = r.content.sha;
+        if(ancien && ancien !== chemin){
+          await gh("DELETE", "/contents/" + cheminURL(ancien), {message: `Déplace l'archive ${nettoyer(g.ref)} vers le niveau ${g.level}`, sha: shaDe[ancien]});
+          delete shaDe[ancien]; MODIFS.set(d.id, null);
+        }
+        const id = chemin.slice(RACINE.length);
+        MODIFS.set(id, analyserArchive(id, texte));
+        cacheArchives = appliquerModifs(cacheArchives || []);
+        closeModal(); tick(`${user.name} · archive enregistrée — ${nettoyer(g.ref)}`);
+        await refreshIndex(); selectLevel(g.level); currentId = id; renderList(); renderView();
+      }catch(e){ $("eSave").disabled = false; $("eMsg").className = "msg err"; $("eMsg").textContent = e.message; }
+    };
+  });
+}
+
+function suppression(d){
+  avecCle(() => {
+    openModal(`<h3>SUPPRIMER L'ARCHIVE</h3>
+      <div class="help">Supprimer définitivement <b>${esc(d.ref)} — ${esc(d.title)}</b> du dépôt GitHub ?<br>Elle restera récupérable dans l'historique du dépôt.</div>
+      <div class="msg" id="dMsg"></div>
+      <div class="row"><button class="danger" id="dOk">Supprimer</button><button id="dNo">Annuler</button></div>`);
+    $("dNo").onclick = closeModal;
+    $("dOk").onclick = async () => {
+      $("dOk").disabled = true; $("dMsg").className = "msg"; $("dMsg").textContent = "Suppression sur GitHub…";
+      try{
+        const chemin = RACINE + d.id;
+        await gh("DELETE", "/contents/" + cheminURL(chemin), {message: `Supprime l'archive ${d.ref}`, sha: shaDe[chemin]});
+        delete shaDe[chemin]; MODIFS.set(d.id, null);
+        cacheArchives = appliquerModifs(cacheArchives || []);
+        closeModal(); tick(`${user.name} · archive supprimée — ${d.ref}`);
+        await refreshIndex(); selectLevel(d.level);
+      }catch(e){ $("dOk").disabled = false; $("dMsg").className = "msg err"; $("dMsg").textContent = e.message; }
+    };
+  });
+}
 $("inId").focus();
 }
 </script>
