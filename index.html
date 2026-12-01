@@ -136,8 +136,6 @@ code{color:var(--l2)}
 #boot{min-height:4.5em}
 #boot.err{color:var(--l4)}
 .who .user{color:var(--hi)}
-#btnSon{padding:4px 9px;font-size:11px;min-width:84px}
-#btnSon.off{color:var(--dim)}
 .conn{position:fixed;left:50%;bottom:44px;transform:translateX(-50%);background:#140606;border:1px solid var(--l4);color:var(--l4);padding:8px 14px;font-size:12px;z-index:60}
 </style>
 </head>
@@ -147,7 +145,7 @@ code{color:var(--l2)}
   <header>
     <span class="brand glow">MNÉMOSYNE</span>
     <button id="btnLog" class="auth hidden">Journal</button>
-    <div class="who"><button id="btnSon" title="Activer / couper les sons">Son : oui</button><span id="whoUser">TERMINAL NON AUTHENTIFIÉ</span><span id="whoLvl"></span><button id="btnOut" class="danger auth">Déconnexion</button></div>
+    <div class="who"><span id="whoUser">TERMINAL NON AUTHENTIFIÉ</span><span id="whoLvl"></span><button id="btnOut" class="danger auth">Déconnexion</button></div>
   </header>
   <main>
     <!-- 1. Connexion -->
@@ -390,7 +388,7 @@ async function showHub(){
     }).join("")}
   </div>`;
   v.scrollTop = 0;
-  v.querySelectorAll(".hubcard").forEach(c => { c.onclick = () => selectLevel(+c.dataset.n); c.addEventListener("pointerenter", sonSurvol); });
+  v.querySelectorAll(".hubcard").forEach(c => c.onclick = () => selectLevel(+c.dataset.n));
 }
 
 /* ---------- 3. Colonne des archives ---------- */
@@ -488,51 +486,6 @@ $("modal").addEventListener("click", e => { if(e.target.id === "modal") closeMod
 document.addEventListener("keydown", e => { if(e.key === "Escape") closeModal(); });
 
 if(STATIQUE) $("btnLog").remove();   // pas de journal en mode page web
-
-/* ---------- Sons (synthétisés, aucun fichier) ---------- */
-let audio = null, sonActif = true, dernierSurvol = 0;
-try{ sonActif = localStorage.getItem("mnemosyne_son") !== "0"; }catch(e){}
-function majBoutonSon(){ $("btnSon").textContent = "Son : " + (sonActif ? "oui" : "non"); $("btnSon").classList.toggle("off", !sonActif); }
-majBoutonSon();
-function ctx(){
-  if(!audio){ const C = window.AudioContext || window.webkitAudioContext; if(!C) return null; audio = new C(); }
-  if(audio.state === "suspended") audio.resume().catch(()=>{});
-  return audio;
-}
-// une note : oscillateur -> filtre passe-bande -> enveloppe
-function bip(t0, {type="sine", f1, f2=f1, dur, vol=.08, q=4}){
-  const c = audio, o = c.createOscillator(), g = c.createGain(), bp = c.createBiquadFilter();
-  o.type = type; o.frequency.setValueAtTime(f1, t0); o.frequency.exponentialRampToValueAtTime(f2, t0 + dur);
-  bp.type = "bandpass"; bp.frequency.value = Math.sqrt(f1*f2); bp.Q.value = q;
-  g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(vol, t0 + .006);
-  g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
-  o.connect(bp).connect(g).connect(c.destination); o.start(t0); o.stop(t0 + dur + .02);
-}
-// survol d'un niveau : blip aigu, très bref, légèrement montant
-function sonSurvol(){
-  if(!sonActif) return; const now = performance.now(); if(now - dernierSurvol < 60) return; dernierSurvol = now;
-  const c = ctx(); if(!c || c.state !== "running") return;
-  const t = c.currentTime;
-  bip(t, {type:"sine", f1:2100, f2:2900, dur:.05, vol:.05, q:2});
-  bip(t + .012, {type:"triangle", f1:4200, f2:4600, dur:.03, vol:.015, q:6});
-}
-// sélection : chirp à deux tons, montant, avec un écho métallique
-function sonSelection(){
-  if(!sonActif) return; const c = ctx(); if(!c) return;
-  const t = c.currentTime + .005;
-  bip(t,        {type:"square",   f1:520,  f2:1040, dur:.09, vol:.05,  q:3});
-  bip(t + .07,  {type:"triangle", f1:1560, f2:1660, dur:.14, vol:.06,  q:5});
-  bip(t + .07,  {type:"sine",     f1:3120, f2:3300, dur:.10, vol:.015, q:8});
-}
-document.addEventListener("click", e => {
-  if(e.target.closest("#btnSon")) return;
-  if(e.target.closest(".hubcard, .item, button")) sonSelection();
-}, true);
-$("btnSon").onclick = () => {
-  sonActif = !sonActif; majBoutonSon();
-  try{ localStorage.setItem("mnemosyne_son", sonActif ? "1" : "0"); }catch(e){}
-  if(sonActif){ ctx(); sonSelection(); }
-};
 $("inId").focus();
 }
 </script>
