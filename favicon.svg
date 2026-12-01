@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="13" fill="#05070a"/>
+  <!-- anneau du sceau : les 5 couleurs des Sceaux (le violet est éclairci pour rester visible) -->
+  <g fill="none" stroke-width="5.5" stroke-dasharray="25.6 125.2">
+    <circle cx="32" cy="32" r="24" stroke="#4C8C4A" transform="rotate(-81 32 32)"/>
+    <circle cx="32" cy="32" r="24" stroke="#E0B530" transform="rotate(-9 32 32)"/>
+    <circle cx="32" cy="32" r="24" stroke="#F08A24" transform="rotate(63 32 32)"/>
+    <circle cx="32" cy="32" r="24" stroke="#D7263D" transform="rotate(135 32 32)"/>
+    <circle cx="32" cy="32" r="24" stroke="#bc92b6" transform="rotate(207 32 32)"/>
+  </g>
+  <circle cx="32" cy="32" r="17.5" fill="#0a0f14" stroke="#1c2a33" stroke-width="1"/>
+  <!-- M phosphore -->
+  <path d="M22.5 41.5V23l9.5 11 9.5-11v18.5" fill="none" stroke="#7ee08f" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>
