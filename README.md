@@ -28,6 +28,16 @@ Terminal d'archives militaires pour un univers de fiction : chaque utilisateur s
 
 Noms, couleurs et descriptions sont modifiables dans `donnees/sceaux.txt`.
 
+## Version en ligne
+
+Le terminal peut aussi s'ouvrir directement dans le navigateur, sans rien installer :
+
+**https://lightlegion351.github.io/MNEMOSYNE-Archives-centrales-Imperiales/**
+
+Dans ce mode, la page lit les fichiers du dépôt : modifier ou ajouter une archive sur GitHub la met à jour en ligne après une minute environ. Différences avec la version installée :
+- pas de journal d'audit ;
+- tout le contenu du dépôt reste lisible par une personne qui va fouiller les fichiers sur GitHub. Le filtrage par Sceau sert le jeu, il ne protège rien.
+
 ## Installation
 
 1. Installez [Python 3](https://www.python.org/downloads/) (sous Windows, cochez **« Add python.exe to PATH »**). Aucune autre dépendance.

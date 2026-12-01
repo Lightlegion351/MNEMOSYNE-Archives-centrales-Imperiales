@@ -196,8 +196,106 @@ let jeton = null, user = null, sceaux = [], maxLvl = 5, docs = [];
 let curLevel = null, currentId = null;
 const lv = n => sceaux.find(s => s.n === n) || {n, name: seal(n), color: "#7ee08f", desc: ""};
 
+/* ---------- Mode page web (GitHub Pages) : lit directement les fichiers du dépôt ---------- */
+const STATIQUE = location.hostname.endsWith("github.io") || location.protocol === "file:" || new URLSearchParams(location.search).has("statique");
+const BASE = new URL(/\/interface(\/(index\.html)?)?$/.test(location.pathname) ? "../" : "./", location.href);
+const ROM = {I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7,VIII:8,IX:9,X:10};
+function lireNiveau(t){
+  const m = /^\s*(?:sceau\s*)?(\d+|[IVX]+)\b/i.exec(String(t ?? "")); if(!m) return null;
+  const v = m[1].toUpperCase(); return /^\d+$/.test(v) ? +v : (ROM[v] || null);
+}
+async function lireFichier(chemin){
+  const url = new URL(chemin.split("/").map(encodeURIComponent).join("/"), BASE);
+  const r = await fetch(url, {cache: "no-store"});
+  if(!r.ok) throw Object.assign(new Error("Fichier introuvable : " + chemin), {status: r.status});
+  const buf = await r.arrayBuffer();
+  try{ return new TextDecoder("utf-8", {fatal: true}).decode(buf).replace(/^﻿/, ""); }
+  catch(e){ return new TextDecoder("windows-1252").decode(buf); }
+}
+const lignesTableau = txt => txt.split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith("#")).map(l => l.split(";").map(c => c.trim()));
+async function lireSceaux(){
+  const out = [];
+  for(const c of lignesTableau(await lireFichier("donnees/sceaux.txt").catch(() => ""))){
+    const n = lireNiveau(c[0]); if(!n) continue;
+    out.push({n, name: (c[1] || "SCEAU " + n).toUpperCase(), color: /^#[0-9a-f]{6}$/i.test(c[2]||"") ? c[2] : "#7ee08f", desc: c.slice(3).join(" ; ")});
+  }
+  return out.sort((a,b) => a.n - b.n);
+}
+const CLES = {reference:"ref","référence":"ref",ref:"ref",titre:"title",title:"title",date:"date",emetteur:"author","émetteur":"author",auteur:"author",etiquettes:"tags","étiquettes":"tags",tags:"tags",sceau:"level",niveau:"level"};
+function analyserArchive(rel, txt){
+  const lignes = txt.replace(/\r\n?/g, "\n").split("\n"); const meta = {}; let corps = lignes.join("\n");
+  if(lignes[0]?.trim() === "---"){
+    const fin = lignes.findIndex((l,i) => i > 0 && l.trim() === "---");
+    if(fin > 0){
+      lignes.slice(1, fin).forEach(l => { const i = l.indexOf(":"); if(i < 0) return; const k = CLES[l.slice(0,i).trim().toLowerCase()]; if(k) meta[k] = l.slice(i+1).trim(); });
+      corps = lignes.slice(fin+1).join("\n");
+    }
+  }
+  const parts = rel.split("/"); let level = lireNiveau(meta.level);
+  for(let i = parts.length - 2; level == null && i >= 0; i--) level = lireNiveau(parts[i]);
+  if(level == null) return null;
+  const stem = parts[parts.length-1].replace(/\.(txt|md)$/i, "");
+  return {id: rel, ref: meta.ref || stem, title: meta.title || stem, date: meta.date || "", author: meta.author || "", tags: meta.tags || "", level, body: corps.replace(/^\n+|\n+$/g, "")};
+}
+function caviarder(corps, niveau, max){
+  return corps.replace(/\[\[(\d+)\|([\s\S]*?)\]\]/g, (m, n, t) => { n = +n;
+    if(n <= niveau) return m; if(n >= max) return "";
+    return `[[${n}|` + "█".repeat(Math.max(4, Math.min(60, t.length))) + "]]"; });
+}
+let cacheArchives = null, cacheT = 0;
+async function listerArchives(){
+  if(cacheArchives && Date.now() - cacheT < 60000) return cacheArchives;
+  // dépôt déduit de l'adresse : https://<compte>.github.io/<depot>/
+  const compte = location.hostname.split(".")[0], depot = location.pathname.split("/")[1];
+  let chemins;
+  try{
+    const r = await fetch(`https://api.github.com/repos/${compte}/${depot}/git/trees/HEAD?recursive=1`);
+    if(!r.ok) throw 0;
+    chemins = (await r.json()).tree.filter(e => e.type === "blob").map(e => e.path);
+  }catch(e){
+    if(cacheArchives) return cacheArchives;
+    throw new Error("Impossible de lister les archives (GitHub limite à 60 lectures par heure). Réessayez dans quelques minutes.");
+  }
+  chemins = chemins.filter(p => p.startsWith("donnees/archives/") && /\.(txt|md)$/i.test(p))
+                   .map(p => p.slice("donnees/archives/".length))
+                   .filter(rel => !rel.split("/").some(s => s.startsWith("_") || s.startsWith(".")));
+  const lus = await Promise.all(chemins.map(rel => lireFichier("donnees/archives/" + rel).then(t => analyserArchive(rel, t)).catch(() => null)));
+  cacheArchives = lus.filter(Boolean); cacheT = Date.now();
+  return cacheArchives;
+}
+let sessionStatique = null;
+async function apiStatique(path, opts){
+  const url = new URL(path, location.href), body = opts.body ? JSON.parse(opts.body) : {};
+  const err = (status, msg) => Object.assign(new Error(msg), {status});
+  if(url.pathname.endsWith("/api/connexion")){
+    const id = String(body.id||"").trim().toLowerCase(), mdp = String(body.mdp||"");
+    const c = lignesTableau(await lireFichier("donnees/utilisateurs.txt").catch(() => "")).find(c => c.length >= 3 && c[0].toLowerCase() === id);
+    if(!c || c[1] !== mdp || !lireNiveau(c[2])) throw err(401, "Identifiant ou mot de passe invalide.");
+    const sc = await lireSceaux(); const lvl = lireNiveau(c[2]);
+    sessionStatique = {id: c[0], name: c[3] || c[0], lvl};
+    return {jeton: "statique", user: sessionStatique, sceaux: sc.filter(s => s.n <= lvl), max: Math.max(...sc.map(s => s.n))};
+  }
+  if(url.pathname.endsWith("/api/deconnexion")){ sessionStatique = null; return {ok: true}; }
+  const u = sessionStatique; if(!u) throw err(401, "Session expirée.");
+  const sc = await lireSceaux(), max = Math.max(...sc.map(s => s.n));
+  if(url.pathname.endsWith("/api/index")){
+    const docs = (await listerArchives()).filter(a => a.level <= u.lvl).map(({id, ref, title, date, level}) => ({id, ref, title, date, level}));
+    return {sceaux: sc.filter(s => s.n <= u.lvl), max, docs};
+  }
+  if(url.pathname.endsWith("/api/archive")){
+    const a = (await listerArchives()).find(x => x.id === url.searchParams.get("id"));
+    if(!a || a.level > u.lvl) throw err(404, "Archive introuvable.");
+    return {...a, body: caviarder(a.body, u.lvl, max)};
+  }
+  throw err(404, "Indisponible en mode page web.");
+}
+
 /* ---------- Appels au programme ---------- */
 async function api(path, opts = {}){
+  if(STATIQUE){
+    try{ return await apiStatique(path, opts); }
+    catch(e){ if(e.status === 401 && jeton){ resetSession("Session expirée. Reconnectez-vous."); } else if(!e.status){ tick(e.message); } throw e; }
+  }
   let r;
   try{
     r = await fetch(path, {...opts, headers: {"Content-Type": "application/json", "X-Jeton": jeton || "", ...(opts.headers||{})}});
@@ -246,7 +344,7 @@ function enterApp(){
   const L = lv(user.lvl);
   $("whoUser").innerHTML = `<span class="user">${esc(user.name)}</span>`;
   $("whoLvl").innerHTML = `<span class="badge" style="color:${ink(L.color)}">${seal(L.n)} — ${esc(L.name)}</span>`;
-  $("btnLog").classList.toggle("hidden", user.lvl < maxLvl);
+  $("btnLog")?.classList.toggle("hidden", user.lvl < maxLvl);
   tick(`Connecté : ${user.name} · ${seal(user.lvl)}`);
   showHub();
 }
@@ -269,8 +367,12 @@ async function refreshIndex(){
 async function showHub(){
   curLevel = null; currentId = null; $("q").value = "";
   $("app").classList.add("hub");
-  try{ await refreshIndex(); }catch(e){ return; }
   const v = $("view");
+  try{ await refreshIndex(); }
+  catch(e){
+    if(!e.status || e.status >= 500) v.innerHTML = `<div class="denied"><h2>${LOCK} INDEX INDISPONIBLE</h2><div style="font-size:12px">${esc(e.message)}</div></div>`;
+    return;
+  }
   v.innerHTML = `<div class="hubbox">
     <div class="seal">ARCHIVES DES SCEAUX · INDEX PAR CLASSIFICATION</div>
     <div class="gate-title glow">SÉLECTIONNEZ UN SCEAU</div>
@@ -380,6 +482,7 @@ function closeModal(){ $("modal").classList.add("hidden"); }
 $("modal").addEventListener("click", e => { if(e.target.id === "modal") closeModal(); });
 document.addEventListener("keydown", e => { if(e.key === "Escape") closeModal(); });
 
+if(STATIQUE) $("btnLog").remove();   // pas de journal en mode page web
 $("inId").focus();
 }
 </script>
