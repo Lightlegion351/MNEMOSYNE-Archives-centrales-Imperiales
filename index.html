@@ -118,7 +118,22 @@ main{display:grid;grid-template-columns:minmax(280px,380px) 1fr;min-height:0}
 .modal ol{margin:6px 0 12px;padding-left:20px;line-height:1.8;font-size:12px;color:var(--dim)}
 .modal ol b{color:var(--hi);font-weight:400}
 .adminbadge{color:var(--l2)}
+/* Guide de rédaction, à gauche du formulaire */
+.modal .box.large{width:min(1240px,100%)}
+.edgrid{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:20px;align-items:start}
+.guide{border:1px solid var(--line);border-left:3px solid var(--l2);background:#070b0d;padding:12px 14px;font-size:12px;line-height:1.55;color:var(--dim);max-height:calc(92vh - 110px);overflow:auto;position:sticky;top:0}
+.guide h4{margin:12px 0 4px;color:var(--hi);font-size:11px;letter-spacing:.2em;font-weight:400}
+.guide h4:first-child{margin-top:0}
+.guide p{margin:0 0 4px}
+.guide b{color:var(--txt);font-weight:400}
+.guide table{border-collapse:collapse;width:100%}
+.guide td{padding:2px 6px 2px 0;vertical-align:top}
+.guide td:first-child{color:var(--l2);white-space:nowrap;width:1%}
+.guide tr[data-type],.guide tr[data-n]{cursor:pointer}
+.guide tr[data-type]:hover td,.guide tr[data-n]:hover td{color:var(--hi)}
+.guide .astuce{margin-top:10px;font-size:11px;border-top:1px dashed var(--line);padding-top:8px}
 @media (max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){.edgrid{grid-template-columns:minmax(0,1fr)}.guide{order:2;position:static;max-height:none}}
 .redact{background:#000;color:transparent;border:1px solid #222;padding:0 2px;cursor:help;user-select:none;position:relative}
 .redact:hover::after{content:attr(data-l);position:absolute;left:0;top:-20px;color:var(--l4);font-size:10px;white-space:nowrap;background:#000;padding:1px 5px;border:1px solid var(--l4)}
 .unredact{border-bottom:1px dashed currentColor}
@@ -507,7 +522,7 @@ $("btnLog").onclick = async () => {
     $("mClose").onclick = closeModal;
   }catch(e){}
 };
-function openModal(html){ $("modalBox").innerHTML = html; $("modal").classList.remove("hidden"); }
+function openModal(html){ $("modalBox").classList.remove("large"); $("modalBox").innerHTML = html; $("modal").classList.remove("hidden"); }
 function closeModal(){ $("modal").classList.add("hidden"); }
 $("modal").addEventListener("click", e => { if(e.target.id === "modal") closeModal(); });
 document.addEventListener("keydown", e => { if(e.key === "Escape") closeModal(); });
@@ -597,11 +612,70 @@ function contenuArchive(f){
   return `---\nreference: ${nettoyer(f.ref)}\ntitre: ${nettoyer(f.title)}\ndate: ${nettoyer(f.date)}\nemetteur: ${nettoyer(f.author)}\netiquettes: ${nettoyer(f.tags)}\n---\n${f.body.replace(/\r\n?/g, "\n").replace(/\n+$/, "")}\n`;
 }
 
+/* ---------- Guide de rédaction (affiché à gauche du formulaire) ---------- */
+const CODE_NIVEAU = {1: "EMP", 2: "RST", 3: "CNF", 4: "HDM", 5: "TRN"};
+const TYPES = [
+  ["MIS", "Compte rendu de mission",                 "COMPTE RENDU DE MISSION — Opération NOM — unité"],
+  ["CTC", "Compte rendu de contact ou d'incident",   "COMPTE RENDU DE CONTACT — nature — lieu"],
+  ["FID", "Fiche d'identification",                  "FICHE D'IDENTIFICATION — désignation « Type »"],
+  ["REN", "Note de renseignement",                   "NOTE DE RENSEIGNEMENT — sujet — zone"],
+  ["ORD", "Ordre d'opérations",                      "ORDRE D'OPÉRATIONS — Opération NOM"],
+  ["DIR", "Directive",                               "DIRECTIVE — sujet"],
+  ["DEP", "Déposition",                              "DÉPOSITION — GRADE Nom — réf. de l'affaire"],
+  ["MED", "Rapport médical",                         ""],
+  ["TEC", "Rapport technique",                       ""],
+  ["ANA", "Étude ou analyse",                        ""],
+  ["ENQ", "Rapport d'enquête",                       "RAPPORT D'ENQUÊTE — affaire"],
+  ["PER", "Dossier individuel",                      ""]
+];
+const NOMS_NIVEAU = {1: "Diffusion Militaire", 2: "Restreint", 3: "Confidentiel", 4: "Secret Haut-Dôme", 5: "Secret Impérial"};
+const GUIDE = `<aside class="guide">
+  <h4>DATE</h4>
+  <p><b>AN.MOIS.JOUR</b></p>
+  <p>An 1 de l'Ère Impériale correspond à 2224.</p>
+  <h4>HEURES DANS LES RAPPORTS</h4>
+  <p><b>140540L</b> = le 14 du mois, à 05 h 40, en heure locale (L).</p>
+  <h4>RÉFÉRENCES</h4>
+  <p>Format : <b>NIVEAU-TYPE-ANNÉE-NUMÉRO</b>, par exemple <b>CNF-CTC-413-001</b>.</p>
+  <h4>NIVEAU</h4>
+  <table>${Object.entries(CODE_NIVEAU).map(([n, c]) => `<tr data-n="${n}"><td>${c}</td><td>${["","I","II","III","IV","V"][n]} — ${NOMS_NIVEAU[n]}</td></tr>`).join("")}</table>
+  <h4>TYPE</h4>
+  <table>${TYPES.map(([c, l]) => `<tr data-type="${c}"><td>${c}</td><td>${l}</td></tr>`).join("")}</table>
+  <h4>TITRES</h4>
+  <table>${TYPES.filter(t => t[2]).map(([c, , t]) => `<tr data-type="${c}"><td>${c}</td><td>${t}</td></tr>`).join("")}</table>
+  <p class="astuce">Astuce : cliquez sur un type pour préremplir la référence (avec le prochain numéro libre) et le titre. Cliquez sur un niveau pour le choisir.</p>
+</aside>`;
+function brancherGuide(){
+  const g = document.querySelector("#modalBox .guide"); if(!g) return;
+  const annee = () => (/^\s*(\d+)/.exec($("eDate").value) || [])[1] || "AAA";
+  const prochainNumero = prefixe => {
+    let max = 0;
+    (cacheArchives || []).forEach(a => { const m = new RegExp("^" + prefixe + "(\\d+)$").exec(a.ref); if(m) max = Math.max(max, +m[1]); });
+    return String(max + 1).padStart(3, "0");
+  };
+  // garde le code de niveau de la référence en accord avec le niveau choisi
+  const majCodeNiveau = () => {
+    const code = CODE_NIVEAU[+$("eLvl").value]; if(!code) return;
+    $("eRef").value = $("eRef").value.replace(/^(EMP|RST|CNF|HDM|TRN)(?=-)/, code);
+  };
+  $("eLvl").addEventListener("change", majCodeNiveau);
+  g.querySelectorAll("tr[data-n]").forEach(tr => tr.onclick = () => { $("eLvl").value = tr.dataset.n; majCodeNiveau(); });
+  g.querySelectorAll("tr[data-type]").forEach(tr => tr.onclick = () => {
+    const type = tr.dataset.type, code = CODE_NIVEAU[+$("eLvl").value] || "EMP";
+    const prefixe = `${code}-${type}-${annee()}-`;
+    $("eRef").value = prefixe + prochainNumero(prefixe);
+    const modele = (TYPES.find(t => t[0] === type) || [])[2];
+    if(modele && !$("eTitle").value.trim()) $("eTitle").value = modele;
+    $("eTitle").focus();
+  });
+}
+
 function editeur(d){
   avecCle(() => {
     const neuf = !d;
     const f = d || {ref: "", title: "", date: "", author: "", tags: "", level: curLevel || 1, body: "# OBJET\n"};
     openModal(`<h3>${neuf ? "NOUVELLE ARCHIVE" : "MODIFIER L'ARCHIVE"}</h3>
+      <div class="edgrid">${GUIDE}<div class="edform">
       <div class="grid2">
         <div class="field"><label for="eRef">RÉFÉRENCE</label><input id="eRef" value="${esc(f.ref)}" placeholder="EMP-MIS-413-002"></div>
         <div class="field"><label for="eLvl">NIVEAU DE SÉCURITÉ</label><select id="eLvl">${sceaux.map(l => `<option value="${l.n}" ${l.n === f.level ? "selected" : ""}>${seal(l.n)} — ${esc(l.name)}</option>`).join("")}</select></div>
@@ -615,8 +689,11 @@ function editeur(d){
       <div class="field"><label for="eBody">TEXTE</label><textarea id="eBody">${esc(f.body)}</textarea></div>
       <div class="help"><code># TITRE</code> section · <code>**texte**</code> gras · <code>[[3|texte]]</code> lisible à partir du niveau 3 (barre noire en dessous ; au niveau le plus élevé, invisible pour les autres)</div>
       <div class="msg" id="eMsg"></div>
-      <div class="row"><button class="primary" id="eSave">Enregistrer sur GitHub</button><button id="eNo">Annuler</button></div>`);
+      <div class="row"><button class="primary" id="eSave">Enregistrer sur GitHub</button><button id="eNo">Annuler</button></div>
+      </div></div>`);
+    $("modalBox").classList.add("large");
     $("eNo").onclick = closeModal;
+    brancherGuide();
     $("eSave").onclick = async () => {
       const g = {ref: $("eRef").value, title: $("eTitle").value, date: $("eDate").value, author: $("eAuth").value,
                  tags: $("eTags").value, level: +$("eLvl").value, body: $("eBody").value};
