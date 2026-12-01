@@ -1,0 +1,115 @@
+============================================================
+  MNÉMOSYNE — Terminal d'archives à Sceaux de classification
+============================================================
+
+1. INSTALLATION (une seule fois)
+------------------------------------------------------------
+Le logiciel a besoin de Python 3 (gratuit).
+- Windows : https://www.python.org/downloads/
+  IMPORTANT : pendant l'installation, cochez la case
+  « Add python.exe to PATH ».
+- Mac / Linux : Python 3 est généralement déjà installé.
+
+Aucune autre installation, aucune connexion Internet nécessaire.
+
+
+2. LANCER LE TERMINAL
+------------------------------------------------------------
+- Windows : double-cliquez sur « Lancer MNEMOSYNE (Windows).bat ».
+- Mac / Linux : double-cliquez sur « lancer-mac-linux.command »
+  (ou tapez : python3 mnemosyne.py).
+
+Une fenêtre noire s'ouvre, puis le terminal apparaît dans votre
+navigateur. Laissez la fenêtre noire ouverte pendant l'utilisation :
+la fermer arrête le terminal.
+
+Partie à plusieurs (chaque joueur sur son appareil) :
+lancez « Lancer MNEMOSYNE - reseau local (Windows).bat ».
+La fenêtre noire affiche une adresse du type http://192.168.x.x:8765/
+à ouvrir sur les autres appareils connectés à la même box.
+(Windows peut demander d'autoriser Python dans le pare-feu.)
+
+
+3. LES DOSSIERS
+------------------------------------------------------------
+donnees/
+  utilisateurs.txt   les comptes : identifiant ; mot de passe ; sceau ; nom
+  sceaux.txt         les 5 Sceaux : numéro ; nom ; couleur ; description
+  journal.txt        créé automatiquement : connexions et consultations
+  archives/
+    _MODELE - copiez-moi.txt          modèle d'archive (jamais affiché)
+    Sceau 1 - Diffusion militaire/    une archive = un fichier .txt
+    Sceau 2 - Restreint/
+    Sceau 3 - Confidentiel/
+    Sceau 4 - Secret Haut-Dome/
+    Sceau 5 - Secret Imperial/
+
+Tout est relu en direct : ajoutez, modifiez ou supprimez un fichier,
+puis revenez au menu des Sceaux dans le terminal. Pas besoin de
+redémarrer.
+
+
+4. AJOUTER UNE ARCHIVE
+------------------------------------------------------------
+1. Copiez « _MODELE - copiez-moi.txt » dans le dossier du Sceau voulu.
+2. Renommez la copie (ex. « EMP-MIS-413-002 - Rapport.txt »).
+3. Ouvrez-la avec le Bloc-notes et remplissez-la :
+
+   ---
+   reference: EMP-MIS-413-002
+   titre: Rapport de mission — Escouade Héron
+   date: 413.01.15
+   emetteur: Sgt. A. Varenne
+   etiquettes: mission, Héron
+   ---
+   # PREMIÈRE SECTION
+   Texte de l'archive…
+
+Mise en forme du texte :
+  # TITRE               une ligne qui commence par # = titre de section
+  **mot**               gras
+  [[3|texte secret]]    passage lisible seulement à partir du Sceau 3 ;
+                        en dessous, il devient une barre noire.
+  [[5|texte]]           au Sceau le plus élevé : le passage disparaît
+                        complètement pour les autres (aucune barre).
+
+Le Sceau d'une archive = le dossier où elle se trouve. Pour la
+reclasser, déplacez le fichier. (On peut aussi écrire « sceau: 4 »
+dans l'en-tête : l'en-tête est alors prioritaire.)
+
+Les fichiers dont le nom commence par _ ne sont jamais affichés :
+pratique pour les brouillons.
+
+
+5. GÉRER LES UTILISATEURS
+------------------------------------------------------------
+Ouvrez donnees/utilisateurs.txt et ajoutez une ligne par personne :
+
+   identifiant ; mot de passe ; sceau ; nom affiché
+
+Une personne ne voit que les Sceaux jusqu'au sien. Les niveaux
+au-dessus n'apparaissent nulle part, et le logiciel ne les envoie
+même pas au navigateur.
+
+Comptes d'exemple :
+   recrue     / plaines398   → Sceau 1
+   varenne    / heron-118    → Sceau 2
+   orme       / vigile-7     → Sceau 3
+   directeur  / aurum-xvii   → Sceau 4
+   empereur   / haut-dome    → Sceau 5 (voit aussi le Journal)
+
+Attention : les mots de passe sont écrits en clair dans le fichier.
+C'est fait pour un jeu, pas pour protéger de vrais secrets.
+N'utilisez pas vos vrais mots de passe.
+
+
+6. EN CAS DE SOUCI
+------------------------------------------------------------
+- « Python est introuvable » : réinstallez Python en cochant
+  « Add python.exe to PATH ».
+- Une archive n'apparaît pas : regardez la fenêtre noire, un message
+  [!] explique pourquoi (souvent : fichier hors d'un dossier « Sceau N »).
+- Accents bizarres : enregistrez le fichier en « UTF-8 » dans le
+  Bloc-notes (Fichier > Enregistrer sous > Encodage).
+- « Liaison perdue » dans le terminal : la fenêtre noire a été fermée,
+  relancez le logiciel.

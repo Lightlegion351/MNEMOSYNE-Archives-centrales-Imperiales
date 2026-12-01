@@ -1,0 +1,15 @@
+---
+reference: HD-000
+titre: Registre des dossiers scellés
+date: —
+emetteur: Chancellerie du Haut-Dôme
+etiquettes: registre, dossiers scellés
+---
+# AVERTISSEMENT
+Les dossiers ci-dessous n'existent dans aucun index inférieur. Leur seule mention à un niveau inférieur constitue un crime de haute trahison.
+
+# REGISTRE
+- HD-001 — Testament du 17ᵉ Empereur
+- HD-002 — Rapport de contact avec N01
+- HD-003 — Origine de l'Essaim *(à rédiger)*
+- HD-004 — Lignée impériale : la vérité sur la succession *(à rédiger)*

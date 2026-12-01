@@ -1,0 +1,19 @@
+---
+reference: EMP-ID-L-003
+titre: Fiche d'identification — EMNA Linéaire « Traqueur »
+date: 412.02.11
+emetteur: Bureau d'instruction des Corps
+etiquettes: EMNA, Linéaire, Traqueur, identification
+---
+# SIGNALEMENT
+Silhouette basse et allongée, quatre membres articulés. Se déplace par bonds courts et silencieux.
+
+# COMPORTEMENT
+Chasse seul ou en paire. Suit les traces thermiques sur plusieurs kilomètres. N'attaque qu'une fois la cible isolée.
+
+# CONDUITE À TENIR
+- Ne jamais se séparer de son escouade.
+- Tir de saturation sur les articulations, jamais sur le corps.
+- Signaler toute trace par radio, même incertaine.
+
+Savoir le reconnaître, c'est survivre. — Bureau d'instruction

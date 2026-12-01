@@ -1,0 +1,21 @@
+# ============================================================
+#  MNÉMOSYNE — UTILISATEURS
+# ============================================================
+#  Une ligne par personne :
+#     identifiant ; mot de passe ; sceau ; nom affiché
+#
+#  - sceau : de 1 (Diffusion militaire) à 5 (Secret Impérial).
+#    On peut écrire 3, III ou Sceau III.
+#  - nom affiché : facultatif, apparaît en haut du terminal.
+#  - Les lignes qui commencent par # sont ignorées.
+#  - L'identifiant ne tient pas compte des majuscules,
+#    le mot de passe si.
+#  - Les changements sont pris en compte à la connexion suivante,
+#    sans redémarrer le logiciel.
+# ============================================================
+
+recrue     ; plaines398   ; 1 ; Soldat I. Varo, 6e Corps
+varenne    ; heron-118    ; 2 ; Sgt. A. Varenne, escouade Héron
+orme       ; vigile-7     ; 3 ; Agent 7-Orme, DSGI
+directeur  ; aurum-xvii   ; 4 ; Directeur du DSGI
+empereur   ; haut-dome    ; 5 ; Sa Majesté le 18e Empereur

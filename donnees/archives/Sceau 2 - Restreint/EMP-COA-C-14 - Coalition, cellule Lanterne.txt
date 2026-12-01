@@ -1,0 +1,19 @@
+---
+reference: EMP-COA-C-14
+titre: Fiche de cellule — Coalition, cellule « Lanterne »
+date: 412.01.20
+emetteur: Renseignement des Corps
+etiquettes: Coalition, cellule, Lanterne
+---
+# ZONE D'ACTIVITÉ
+Faubourgs industriels de Port-Ardoise et routes de ravitaillement du 6ᵉ Corps.
+
+# MODE OPÉRATOIRE
+Sabotage de convois, vol d'armes, propagande dans les casernes. Évite les affrontements directs.
+
+# MEMBRES IDENTIFIÉS
+- « Le Veilleur » : chef présumé, ancien sous-officier impérial.
+- « Mèche » : spécialiste en explosifs.
+
+# DEGRÉ DE MENACE
+Modéré. La cellule semble chercher des informations sur [[4|la mort du 17ᵉ Empereur]] plutôt qu'à combattre.

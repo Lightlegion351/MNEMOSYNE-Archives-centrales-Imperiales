@@ -1,0 +1,18 @@
+---
+reference: EMP-HIST-398
+titre: Histoire officielle — La campagne des Plaines de Verre
+date: 398.11.30
+emetteur: Archives impériales — Section historique
+etiquettes: histoire, campagne, Plaines de Verre
+---
+# RÉSUMÉ
+En 398, les 3ᵉ et 9ᵉ Corps repoussent la première grande offensive de l'Essaim aux Plaines de Verre, au prix de onze jours de combats.
+
+# FAITS D'ARMES
+- Tenue du Pont d'Halde par la 2ᵉ compagnie du 9ᵉ Corps, sans relève pendant 96 heures.
+- Première destruction confirmée d'un nid d'EMNA Linéaires.
+
+# CONCLUSION
+La victoire des Plaines de Verre marque l'arrêt de l'avancée de l'Essaim vers le cœur de l'Empire.
+
+[[3|Les pertes réelles sont trois fois supérieures au chiffre officiel. Voir rapport d'état-major EMP-EM-398-41.]]

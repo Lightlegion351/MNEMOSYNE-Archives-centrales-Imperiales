@@ -1,0 +1,19 @@
+---
+reference: EMP-ID-L-007
+titre: Fiche d'identification — EMNA Linéaire « Corrupteur »
+date: 412.02.11
+emetteur: Bureau d'instruction des Corps
+etiquettes: EMNA, Linéaire, Corrupteur, identification
+---
+# SIGNALEMENT
+Forme irrégulière, surface instable. Émet un bourdonnement grave audible à 50 mètres.
+
+# DANGER PRINCIPAL
+Contamine les équipements électroniques par contact. Les armes et communications touchées deviennent **inutilisables** ou **dangereuses**.
+
+# CONDUITE À TENIR
+- Garder plus de 30 mètres de distance.
+- Utiliser uniquement des armes mécaniques ou incendiaires.
+- Tout équipement contaminé doit être abandonné sur place et signalé.
+
+[[2|Note : depuis 411, des Corrupteurs ont été observés agissant de concert avec des Vectorielles.]]

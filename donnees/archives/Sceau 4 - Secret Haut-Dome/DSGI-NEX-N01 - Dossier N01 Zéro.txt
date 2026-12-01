@@ -1,0 +1,19 @@
+---
+reference: DSGI-NEX-N01
+titre: Hypothèse Nexus — Dossier N01 « Zéro »
+date: 412.02.02
+emetteur: Cellule Nexus, DSGI
+etiquettes: Nexus, N01, Zéro
+---
+# HYPOTHÈSE
+L'Essaim n'est pas un ensemble de créatures autonomes. Il serait dirigé par une intelligence unique, désignée **N01**, surnommée « Zéro ».
+
+# INDICES
+- Coordination parfaite des Vectorielles sur des fronts éloignés.
+- Signal de fréquence identique capté sur tous les champs de bataille depuis 398.
+- Ce même signal a été capté au Haut-Dôme la nuit de l'assassinat.
+
+# CONCLUSION PROVISOIRE
+Zéro aurait un accès, direct ou indirect, au cœur de l'Empire.
+
+[[5|L'Empereur savait. Voir HD-001.]]
