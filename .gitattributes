@@ -1,7 +1,0 @@
-*.bat      text eol=crlf
-*.txt      text eol=crlf
-*.py       text eol=lf
-*.command  text eol=lf
-*.html     text eol=lf
-*.md       text eol=lf
-*.png      binary
