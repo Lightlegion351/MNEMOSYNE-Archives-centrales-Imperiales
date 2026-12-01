@@ -2,20 +2,62 @@
 #  MNÉMOSYNE — UTILISATEURS
 # ============================================================
 #  Une ligne par personne :
-#     identifiant ; mot de passe ; sceau ; nom affiché
+#     identifiant ; mot de passe ; niveau ; nom affiché
 #
-#  - sceau : de 1 (Diffusion militaire) à 5 (Secret Impérial).
-#    On peut écrire 3, III ou Sceau III.
+#  - niveau : de 1 (Diffusion militaire) à 5 (Secret Impérial).
+#    On peut écrire 3, III ou Niveau III.
 #  - nom affiché : facultatif, apparaît en haut du terminal.
 #  - Les lignes qui commencent par # sont ignorées.
 #  - L'identifiant ne tient pas compte des majuscules,
 #    le mot de passe si.
-#  - Les changements sont pris en compte à la connexion suivante,
-#    sans redémarrer le logiciel.
 # ============================================================
 
-recrue     ; plaines398   ; 1 ; Soldat I. Varo, 6e Corps
-varenne    ; heron-118    ; 2 ; Sgt. A. Varenne, escouade Héron
-orme       ; vigile-7     ; 3 ; Agent 7-Orme, DSGI
-directeur  ; aurum-xvii   ; 4 ; Directeur du DSGI
-empereur   ; haut-dome    ; 5 ; Sa Majesté le 18e Empereur
+
+# --- HAUT COMMANDEMENT IMPÉRIAL ---
+aeliana.vorastra    ; comete-66      ; 5 ; Aeliana Vorastra, Princesse Impériale
+cassian.thorne      ; ombre-91       ; 5 ; Cassian Thorne, Chef des Gardes Impériaux
+kael.rhyvos         ; cendre-18      ; 4 ; Cdt. Kael Rhyvos, Division de Reconnaissance
+helena.dravik       ; granit-31      ; 4 ; Cdte. Helena Dravik, Division d'Infanterie
+serkan.valoris      ; meteore-44     ; 4 ; Cdt. Serkan Valoris, Division d'Appui Aérien
+malkor.venn         ; titan-86       ; 4 ; Cdt. Malkor Venn, Division de Support Lourd
+
+# --- DIVISION DE RECONNAISSANCE ---
+oren.falk           ; acier-80       ; 3 ; Maj. Oren Falk, état-major de la Reconnaissance
+lysa.marren         ; cobalt-76      ; 2 ; Cne. Lysa Marren, Reconnaissance
+davin.korr          ; flamme-31      ; 2 ; Lt. Davin Korr, Reconnaissance
+tamsin.reyl         ; tempete-99     ; 2 ; Sgt. Tamsin Reyl, Reconnaissance
+jory.vask           ; orion-22       ; 1 ; Cpl. Jory Vask, éclaireur
+nilo.brask          ; phalange-32    ; 1 ; Sdt. Nilo Brask, éclaireur
+
+# --- DIVISION D'INFANTERIE ---
+gareth.holm         ; rempart-26     ; 3 ; Col. Gareth Holm, état-major de l'Infanterie
+ysolde.karn         ; heron-40       ; 2 ; Cne. Ysolde Karn, Infanterie
+bastien.morrow      ; falaise-75     ; 2 ; Lt. Bastien Morrow, Infanterie
+mira.toll           ; rubis-77       ; 2 ; Sgt. Mira Toll, Infanterie
+edrik.sorn          ; pulsar-82      ; 1 ; Cpl. Edrik Sorn, Infanterie
+lena.quist          ; lynx-20        ; 1 ; Sdt. Lena Quist, Infanterie
+
+# --- DIVISION D'APPUI AÉRIEN ---
+corvin.hale         ; hydre-69       ; 3 ; Maj. Corvin Hale, état-major de l'Appui Aérien
+aurea.sallis        ; aube-52        ; 2 ; Cne. Aurea Sallis, cheffe d'escadrille
+ivo.renne           ; bastion-82     ; 2 ; Lt. Ivo Renne, pilote
+talia.wren          ; orage-98       ; 2 ; Sgt. Talia Wren, pilote
+ruben.okke          ; foudre-65      ; 1 ; Cpl. Ruben Okke, mécanicien
+sana.dell           ; loup-41        ; 1 ; Aviatrice Sana Dell
+
+# --- DIVISION DE SUPPORT LOURD ---
+bram.ostrav         ; nebula-66      ; 3 ; Col. Bram Ostrav, état-major du Support Lourd
+dorian.vey          ; obsidienne-47  ; 2 ; Cne. Dorian Vey, artillerie
+kira.moss           ; nova-84        ; 2 ; Lt. Kira Moss, blindés
+hugo.barrat         ; braise-40      ; 2 ; Sgt. Hugo Barrat, chef de pièce
+petra.lind          ; dague-22       ; 1 ; Cpl. Petra Lind, mécanicienne
+tomas.grell         ; quartz-63      ; 1 ; Sdt. Tomas Grell, artilleur
+
+# --- CORPS SCIENTIFIQUE ---
+ilsa.moravec        ; fer-19         ; 4 ; Pr. Ilsa Moravec, directrice de la Division de Production
+elias.varn          ; lance-22       ; 3 ; Dr. Elias Varn, chercheur, Division de Recherche
+noor.kassel         ; vigie-79       ; 3 ; Dr. Noor Kassel, biologiste, Division de Recherche
+adrien.solace       ; egide-81       ; 3 ; Dr. Adrien Solace, médecin-chef
+maelle.orsin        ; sabre-70       ; 2 ; Dr. Maëlle Orsin, médecin militaire
+theo.lanz           ; saphir-98      ; 1 ; Theo Lanz, infirmier de campagne
+yara.belin          ; griffon-90     ; 1 ; Yara Belin, assistante de laboratoire

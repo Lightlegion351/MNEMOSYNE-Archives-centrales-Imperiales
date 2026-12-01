@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MNÉMOSYNE — Archives des Sceaux</title>
+<title>MNÉMOSYNE — Archives militaires</title>
 <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png?v=3" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
@@ -151,7 +151,7 @@ code{color:var(--l2)}
     <!-- 1. Connexion -->
     <section id="gate">
       <div class="gate-box">
-        <div class="seal">EMPIRE · ARCHIVES DES SCEAUX</div>
+        <div class="seal">EMPIRE · ARCHIVES MILITAIRES</div>
         <div class="gate-title glow">IDENTIFICATION REQUISE</div>
         <form class="login" id="loginForm" autocomplete="off">
           <div class="field"><label for="inId">IDENTIFIANT</label><input id="inId" autocapitalize="off" spellcheck="false"></div>
@@ -170,7 +170,7 @@ code{color:var(--l2)}
       </div>
       <div id="list"></div>
     </aside>
-    <!-- 2. Menu des Sceaux, puis 4. archive -->
+    <!-- 2. Menu des niveaux de sécurité, puis 4. archive -->
     <section id="view"></section>
   </main>
   <footer id="ticker">▸ Système nominal</footer>
@@ -183,7 +183,7 @@ code{color:var(--l2)}
 const $ = id => document.getElementById(id);
 const LOCK = `<svg class="lock" viewBox="0 0 12 14" aria-hidden="true"><path d="M3.2 6.2V4.3a2.8 2.8 0 0 1 5.6 0v1.9" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="1.2" y="6.2" width="9.6" height="7" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M6 8.6v2.2" stroke="currentColor" stroke-width="1.5"/></svg>`;
 const ROMAN = ["0","I","II","III","IV","V","VI","VII","VIII","IX","X"];
-const seal = n => "SCEAU " + (ROMAN[n] || n);
+const seal = n => "NIVEAU " + (ROMAN[n] || n);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 /* Couleurs lisibles sur fond sombre */
@@ -204,7 +204,7 @@ const STATIQUE = true;   // version en ligne : lit directement les fichiers du d
 const BASE = new URL(/\/interface(\/(index\.html)?)?$/.test(location.pathname) ? "../" : "./", location.href);
 const ROM = {I:1,II:2,III:3,IV:4,V:5,VI:6,VII:7,VIII:8,IX:9,X:10};
 function lireNiveau(t){
-  const m = /^\s*(?:sceau\s*)?(\d+|[IVX]+)\b/i.exec(String(t ?? "")); if(!m) return null;
+  const m = /^\s*(?:(?:niveau|sceau)\s*)?(\d+|[IVX]+)\b/i.exec(String(t ?? "")); if(!m) return null;
   const v = m[1].toUpperCase(); return /^\d+$/.test(v) ? +v : (ROM[v] || null);
 }
 async function lireFichier(chemin){
@@ -218,9 +218,9 @@ async function lireFichier(chemin){
 const lignesTableau = txt => txt.split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith("#")).map(l => l.split(";").map(c => c.trim()));
 async function lireSceaux(){
   const out = [];
-  for(const c of lignesTableau(await lireFichier("donnees/sceaux.txt").catch(() => ""))){
+  for(const c of lignesTableau(await lireFichier("donnees/niveaux.txt").catch(() => ""))){
     const n = lireNiveau(c[0]); if(!n) continue;
-    out.push({n, name: (c[1] || "SCEAU " + n).toUpperCase(), color: /^#[0-9a-f]{6}$/i.test(c[2]||"") ? c[2] : "#7ee08f", desc: c.slice(3).join(" ; ")});
+    out.push({n, name: (c[1] || "NIVEAU " + n).toUpperCase(), color: /^#[0-9a-f]{6}$/i.test(c[2]||"") ? c[2] : "#7ee08f", desc: c.slice(3).join(" ; ")});
   }
   return out.sort((a,b) => a.n - b.n);
 }
@@ -366,7 +366,7 @@ async function refreshIndex(){
   sceaux = r.sceaux; maxLvl = r.max; docs = r.docs;
 }
 
-/* ---------- 2. Menu des Sceaux ---------- */
+/* ---------- 2. Menu des niveaux de sécurité ---------- */
 async function showHub(){
   curLevel = null; currentId = null; $("q").value = "";
   $("app").classList.add("hub");
@@ -377,8 +377,8 @@ async function showHub(){
     return;
   }
   v.innerHTML = `<div class="hubbox">
-    <div class="seal">ARCHIVES DES SCEAUX · INDEX PAR CLASSIFICATION</div>
-    <div class="gate-title glow">SÉLECTIONNEZ UN SCEAU</div>
+    <div class="seal">ARCHIVES MILITAIRES · INDEX PAR NIVEAU DE SÉCURITÉ</div>
+    <div class="gate-title glow">SÉLECTIONNEZ UN NIVEAU DE SÉCURITÉ</div>
     ${sceaux.map(l => {
       const n = docs.filter(d => d.level === l.n).length;
       return `<div class="lvcard hubcard" data-n="${l.n}" style="--c:${l.color};--ct:${ink(l.color)}" title="${esc(l.desc)}">
@@ -443,7 +443,7 @@ async function renderView(){
   const bindBack = () => { $("btnMenu").onclick = showHub; };
   if(!currentId){
     v.innerHTML = back + `<div class="empty glow" style="margin-top:12vh">${esc(lv(curLevel).name)}<br>
-      <span style="font-size:12px">Aucune archive à ce Sceau. Ajoutez des fichiers dans son dossier.</span></div>`;
+      <span style="font-size:12px">Aucune archive à ce niveau. Ajoutez des fichiers dans son dossier.</span></div>`;
     bindBack(); return;
   }
   const want = currentId;
@@ -471,7 +471,7 @@ async function renderView(){
   tick(`${user.name} · consultation — ${d.ref}`);
 }
 
-/* ---------- Journal (Sceau le plus élevé) ---------- */
+/* ---------- Journal (niveau le plus élevé) ---------- */
 $("btnLog").onclick = async () => {
   try{
     const r = await api("/api/journal");
