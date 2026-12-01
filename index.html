@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MNÉMOSYNE — Archives militaires</title>
+<title>MNÉMOSYNE — Archives Centrales Impériales</title>
 <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png?v=3" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
@@ -151,7 +151,7 @@ code{color:var(--l2)}
     <!-- 1. Connexion -->
     <section id="gate">
       <div class="gate-box">
-        <div class="seal">EMPIRE · ARCHIVES MILITAIRES</div>
+        <div class="seal">ARCHIVES CENTRALES IMPÉRIALES</div>
         <div class="gate-title glow">IDENTIFICATION REQUISE</div>
         <form class="login" id="loginForm" autocomplete="off">
           <div class="field"><label for="inId">IDENTIFIANT</label><input id="inId" autocapitalize="off" spellcheck="false"></div>
@@ -377,7 +377,7 @@ async function showHub(){
     return;
   }
   v.innerHTML = `<div class="hubbox">
-    <div class="seal">ARCHIVES MILITAIRES · INDEX PAR NIVEAU DE SÉCURITÉ</div>
+    <div class="seal">ARCHIVES CENTRALES IMPÉRIALES · INDEX PAR NIVEAU DE SÉCURITÉ</div>
     <div class="gate-title glow">SÉLECTIONNEZ UN NIVEAU DE SÉCURITÉ</div>
     ${sceaux.map(l => {
       const n = docs.filter(d => d.level === l.n).length;

@@ -1,4 +1,4 @@
-# MNÉMOSYNE — Archives centrales impériales
+# MNÉMOSYNE — Archives Centrales Impériales
 
 Terminal d'archives militaires pour un univers de fiction. Chaque utilisateur se connecte avec son identifiant et ne voit que les archives de son **niveau de sécurité**, et des niveaux inférieurs.
 
