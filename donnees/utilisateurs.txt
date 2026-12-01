@@ -17,7 +17,7 @@
 # ============================================================
 
 # --- ADMINISTRATION ---
-admin               ; archiviste-7   ; admin ; Administrateur des archives
+admin               ; admin   ; admin ; Administrateur des archives
 
 
 # --- HAUT COMMANDEMENT IMPÉRIAL ---
