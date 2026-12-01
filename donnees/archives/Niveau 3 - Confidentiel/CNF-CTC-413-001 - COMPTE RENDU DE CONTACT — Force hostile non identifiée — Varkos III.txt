@@ -1,0 +1,90 @@
+---
+reference: CNF-CTC-413-001
+titre: COMPTE RENDU DE CONTACT — Force hostile non identifiée — Varkos III
+date: 413.03.16
+emetteur: 41e RI — Bureau renseignement — CDT I. RESSAC
+etiquettes: Contact, Varkos III, Essaim, Coalition, 41e RI, Contact Zéro
+---
+# OBJET
+Compte rendu de l'engagement du 41e RI sur Varkos III le 413.03.14, au cours duquel le régiment et les forces insurgées qu'il affrontait ont été attaqués par une force mécanique hostile non identifiée. Les heures sont données en heure locale de Varkos III (L). Le jour local dure 26 heures standard.
+
+# DESTINATAIRES
+Monsieur le général commandant la Division d'Infanterie.
+Copies : DSGI, Direction de l'analyse des menaces. État-major du Corps Stellaire (pour information).
+
+# RÉFÉRENCES
+(a) CNF-ORD-413-032, ordre d'opérations, Opération DORSALE.
+(b) [[4|HDM-DIR-394-004, directive du Haut-Dôme relative aux règles d'engagement face aux forces insurgées.]]
+(c) CNF-REN-413-139, message initial du 413.03.14, 1720L.
+
+# SITUATION AVANT L'ENGAGEMENT
+**Forces amies.** 41e RI (COL VENSEL), 1 214 personnels, renforcé d'une section de sapeurs et d'un détachement de la Division Médicale. Appui orbital : croiseur Vigilance, Division Expéditionnaire du Corps Stellaire. Mission : réduire le complexe minier Dorsal-7, dernier point d'appui insurgé de Varkos III (réf. a).
+**Forces insurgées.** Brigade Libre de Varkos, courant indépendantiste de la Coalition des Systèmes Libres. Environ 900 combattants retranchés dans Dorsal-7, commandés par Sera KAEL. Siège en cours depuis le 413.03.03. Pourparlers de reddition ouverts depuis le 413.03.12.
+**Population.** Environ 30 000 civils, entre Haute-Varkos et les cités minières du plateau.
+**Indices préalables.** Aucun avant les faits. L'exploitation des capteurs du Vigilance fait apparaître, le 413.03.12 vers 0300L, l'entrée atmosphérique de 9 objets au sud du continent, alors classés comme débris météoritiques.
+
+# DÉROULEMENT DES FAITS
+Heures postérieures à 0705L approximatives : journal de marche détruit avec le PC.
+140540L : la 2e Cie signale des engins quadrupèdes non identifiés en zone intermédiaire, secteur sud. Identifiés à tort comme drones insurgés. Ouverture du feu. Les insurgés tirent sur les mêmes engins et sur nos positions.
+140615L : positions insurgées du secteur sud submergées. Des insurgés désarmés refluent vers nos lignes. Ordre de cesser le feu sur le personnel désarmé.
+140650L : attaque du flanc sud du régiment. Tirs indirects sur la 2e et la 3e Cie.
+140705L : PC régimentaire détruit par tirs indirects. COL VENSEL tué. Le CNE MARROW, cdt la 1re Cie, prend le commandement.
+140730L : demande de cessez-le-feu de Sera KAEL sur la fréquence de garde. Acceptée par le CNE MARROW à 140731L.
+140820L : repli commun dans les galeries de Dorsal-7. Défense commune des accès.
+141100L : engins blancs observés collectant les corps et les épaves.
+141340L : engin lourd à six pattes. Forçage de l'entrée principale. Repli vers le puits d'aération nord.
+141510L : début de l'extraction par les navettes du Vigilance. Blessés amis et insurgés évacués sans distinction.
+141630L : dernière navette. Perte de tout contact avec la surface.
+
+# RENSEIGNEMENT SUR LA FORCE HOSTILE
+Premier compte rendu de contact (transcription radio) :
+CHARDON 2-1 POUR CHARDON, COMPTE RENDU DE CONTACT, PARLEZ.
+VOLUME : 6 à 8 engins, pas de personnel visible.
+ACTIVITÉ : progressent vers le nord, lentement, en ligne.
+LIEU : zone intermédiaire, 400 m sud de la tranchée TULIPE.
+UNITÉ : inconnue, aucun marquage, pas de signature insurgée.
+TEMPS : 140538L.
+ÉQUIPEMENT : engins à quatre pattes, environ 1 m de haut, capteur rond à l'avant, armement non identifié.
+J'OUVRE LE FEU, TERMINÉ.
+**Description.** Engins mécaniques autonomes, bleu nuit, sans marquage. Aucun personnel observé. Volume estimé entre 2 000 et 5 000 engins (cotation C3).
+**Types observés** (désignations EMNA attribuées par le DSGI après les faits) :
+L01c Éclaireur : observés en premier, reconnaissance avant l'attaque.
+L01a Trancheur et L01b Ravageur : en grand nombre, assaut des tranchées.
+L01d Bombardier : tirs indirects, destruction du PC.
+L05a Récolteur : collecte des corps et des épaves.
+L06a Écraseur : un seul, forçage de l'entrée de Dorsal-7.
+**Comportement.** Aucune distinction entre personnels impériaux, insurgés et civils. Aucun repli, aucun prisonnier. Aucune réponse aux appels émis sur les fréquences de garde entre 0600L et 0900L.
+**Observation non confirmée.** Vers 0900L, un témoin signale au sud une structure « de la taille d'un immeuble ». Source unique (cotation F6).
+
+# BILAN
+**Pertes amies** (au 413.03.15, 1200L) : 1 214 engagés. 296 tués. 506 disparus, présumés tués. 137 blessés évacués. 275 indemnes évacués. Aucun corps rapatrié.
+**Insurgés.** 180 personnels évacués, dont 64 blessés, retenus à bord du Vigilance. Autres pertes estimées à 720.
+**Population civile.** Environ 2 300 civils partis par leurs propres moyens entre 0800L et 1500L. Sort des autres habitants inconnu.
+**Matériel.** PC détruit. 14 véhicules légers et 3 véhicules moyens détruits ou abandonnés. Armement collectif abandonné sans destruction préalable.
+**Force hostile.** Environ 600 engins détruits (cotation C3). Aucune épave récupérée.
+
+# CESSEZ-LE-FEU LOCAL
+**Faits.** À 140730L, Sera KAEL demande un cessez-le-feu en vue d'une défense commune de Dorsal-7. Le CNE MARROW l'accepte à 140731L et en rend compte à 140748L, dès le rétablissement de la liaison.
+**Cadre.** [[4|La directive (b) interdit à un commandant de formation de conclure un accord avec des forces insurgées sans autorisation du Haut-Dôme. Cette autorisation n'a pas été sollicitée.]]
+**Circonstances.** PC détruit, chef de corps tué, liaison avec l'échelon supérieur interrompue depuis 0705L. Les deux forces subissaient l'attaque d'un même adversaire, sans possibilité de repli séparé.
+**Effets.** Cessez-le-feu respecté jusqu'à la fin de l'extraction. Aucun incident entre personnels impériaux et insurgés. Les 592 personnels évacués l'ont été grâce à la tenue commune des galeries.
+Le rédacteur se borne à l'exposé des faits. L'appréciation de cette décision relève de l'autorité hiérarchique.
+
+# ENSEIGNEMENTS ET PROPOSITIONS
+**1. Identification de la menace.** Constat : pendant 35 minutes environ, les deux camps se sont engagés mutuellement en prenant les engins pour des moyens adverses. Proposition : créer une classification officielle de cette force et diffuser des fiches de reconnaissance au niveau I.
+**2. Détection précoce.** Constat : l'entrée atmosphérique du 413.03.12 a été enregistrée mais mal interprétée. Proposition : réexaminer les débris météoritiques signalés dans les Mondes-Frontières depuis le 413.01.01 et placer en alerte les systèmes voisins.
+**3. Protection des PC.** Constat : PC détruit 85 minutes après le premier contact par des tirs précis. Proposition : étudier la dispersion et la mobilité des PC face à cette menace.
+**4. Collecte des corps.** Constat : des engins dédiés ont collecté les corps et les épaves. Proposition : confier l'étude de ce comportement à la Division de Recherche.
+**5. Insurgés évacués.** Proposition : statuer sur le statut des 180 personnels insurgés, dont le témoignage est nécessaire au renseignement.
+**6. Contact avec la Coalition.** [[4|Constat : la force hostile frappe indifféremment forces impériales et insurgées. Proposition : soumettre au Haut-Dôme l'ouverture d'un canal de contact avec la Coalition, limité à l'échange d'alertes sur cette menace.]]
+
+# NOTA
+L'incident est désigné « CONTACT ZÉRO » dans les transmissions internes du régiment. Les personnels évacués désignent la force hostile sous le terme « l'Essaim ».
+
+# SIGNATURES
+CDT Ilona RESSAC, chef du bureau renseignement, 41e RI.
+Vu et transmis : CNE Théa MARROW, commandant le 41e RI par intérim.
+
+# PIÈCES JOINTES
+CNF-DEP-413-001 à 004 : dépositions du CPL ASHVAR, de Sera KAEL, du CNE MARROW et du SDT ORSK.
+Annexe B : enregistrements capteurs, transmis séparément.
