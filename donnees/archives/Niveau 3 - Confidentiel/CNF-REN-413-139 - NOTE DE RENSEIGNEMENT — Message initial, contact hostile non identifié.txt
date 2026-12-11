@@ -1,0 +1,25 @@
+---
+reference: CNF-REN-413-139
+titre: NOTE DE RENSEIGNEMENT — Message initial, contact hostile non identifié — Varkos III
+date: 413.03.14
+emetteur: 41e RI — CNE T. MARROW, commandant par intérim
+etiquettes: message initial, contact, Varkos III, Essaim, 41e RI
+---
+# EN-TÊTE
+PRIORITÉ : FLASH
+GDH : 141720L MAR 413
+DE : CHARDON, à bord du Vigilance
+À : Division d'Infanterie, Corps Planétaire
+COPIE : DSGI, Secteur du Renseignement
+
+# TEXTE
+1. Le 140540L, contact avec une force mécanique hostile non identifiée sur Varkos III. Aucun marquage. Aucun personnel. Aucune réponse aux appels.
+2. La force hostile a attaqué simultanément nos positions et celles des insurgés de la Brigade Libre. Civils également pris pour cible.
+3. PC régimentaire détruit à 140705L. COL VENSEL tué. Je commande le régiment par intérim.
+4. Cessez-le-feu local conclu avec la Brigade Libre à 140731L pour défense commune de Dorsal-7. Rendu compte à 140748L. Cessez-le-feu respecté jusqu'à l'extraction.
+5. Extraction par le Vigilance achevée à 141630L. 412 personnels du 41e RI et 180 insurgés évacués. Pertes en cours de décompte, supérieures à 750.
+6. Aucune épave ennemie récupérée. Varkos III à considérer comme perdue.
+7. Compte rendu détaillé à suivre.
+8. Demande instructions sur le statut des 180 insurgés évacués.
+
+CNE Théa MARROW
