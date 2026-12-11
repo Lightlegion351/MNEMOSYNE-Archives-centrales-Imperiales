@@ -1,0 +1,60 @@
+---
+reference: CNF-CTC-414-003
+titre: COMPTE RENDU DE CONTACT — Force EMNA — Caldre II
+date: 414.04.11
+emetteur: 112e RI — Bureau renseignement — CNE E. DORVAL
+etiquettes: contact, Caldre II, Essaim, EMNA, carcasses, noxilium, 112e RI
+---
+# OBJET
+Compte rendu de l'engagement du 414.04.08 sur Caldre II contre une force EMNA. Pour la première fois, une attaque de l'Essaim a été repoussée et des carcasses d'unités ennemies ont été récupérées.
+Heures en heure locale de Caldre II (L).
+
+# DESTINATAIRES
+Monsieur le général commandant la Division d'Infanterie, Corps Planétaire.
+Copies : DSGI, Secteur du Renseignement. Corps Scientifique, Division de Recherches.
+
+# RÉFÉRENCES
+(a) CNF-CTC-413-001, compte rendu du premier contact, Varkos III.
+(b) Fiches d'identification EMNA, niveau I, diffusées en 413.
+
+# SITUATION AVANT L'ENGAGEMENT
+**Forces amies.** 112e RI (COL H. BRENNAN), 1 180 personnels. Renforts : une compagnie du 9e Régiment de Support Lourd et une escadrille de la Division d'Appui Aérien. Appui orbital : frégate Inflexible, Division de Défense Stellaire.
+**Mission.** Garde du complexe d'extraction de noxilium de Caldre II, monde minier d'un secteur de légation des Mondes-Frontières, après l'alerte générale déclenchée par les deux premiers contacts.
+**Population.** Environ 12 000 civils. Le légat du secteur avait fait évacuer 60 % de la population vers le système voisin avant l'attaque.
+**Préparation.** Les fiches d'identification EMNA avaient été étudiées par toutes les compagnies. Des positions dispersées et des PC mobiles avaient été mis en place, conformément aux enseignements de Varkos III.
+
+# DÉROULEMENT DES FAITS
+080412L : la section de reconnaissance signale des EMNA-L01c Éclaireurs à 6 km au sud du complexe. Alerte générale.
+080450L : arrivée de la force principale : L01a Trancheurs et L01b Ravageurs en grand nombre, appuyés par des L01d Bombardiers.
+080510L : premiers tirs indirects sur les positions avancées. Les PC dispersés ne sont pas touchés.
+080620L : engagement de L02a Briseurs et L02b Fracasseurs contre le flanc est. Ils sont arrêtés par les armes lourdes du 9e Régiment de Support Lourd.
+080740L : trois plateformes lourdes (deux L06a Écraseurs, un L06b Dévastateur) apparaissent au sud. Elles sont détruites par l'escadrille d'appui aérien avant d'atteindre le complexe. Un aéronef perdu.
+080905L : des L05a Récolteurs, escortés par des L05b auxiliaires, entrent sur le champ de bataille. Ordre de les traiter en priorité. Plusieurs sont détruits.
+081020L : l'Essaim se retire vers le sud. Premier repli observé depuis le début des contacts.
+081100L à 081600L : la section de sapeurs récupère 17 carcasses dans la zone des combats, sous la protection de la 2e Cie. Les autres épaves ont été emportées par les Récolteurs ou sont trop détruites pour être exploitées.
+
+# FORCES HOSTILES OBSERVÉES
+Volume estimé : 1 500 à 2 500 unités (cotation B3).
+Types identifiés : L01a, L01b, L01c, L01d, L02a, L02b, L05a, L05b, L06a, L06b.
+**Observation non confirmée.** Un observateur signale, en arrière des lignes ennemies, une unité plus grande que les L01, sans arme visible et immobile pendant tout l'engagement. Elle aurait quitté le champ de bataille avec le repli (cotation C4).
+
+# BILAN
+**Pertes amies** : 214 tués, 31 disparus, 296 blessés. Un aéronef perdu.
+**Force hostile** : environ 900 unités détruites (cotation B3).
+**Carcasses récupérées** : 17 (14 L01 et 3 L02), transmises à la Division de Recherches le 414.04.10.
+**Complexe d'extraction** : endommagé mais conservé. Reprise de la production estimée sous 60 jours.
+
+# ENSEIGNEMENTS
+**1. Les fiches EMNA sont efficaces.** L'identification immédiate des types a permis de répartir les feux sans délai.
+**2. La dispersion protège le commandement.** Aucun PC n'a été détruit, contrairement à Varkos III.
+**3. Les Récolteurs sont une cible prioritaire.** Chaque Récolteur détruit a laissé des épaves sur le terrain. Sans eux, aucune carcasse n'aurait pu être récupérée.
+**4. L'Essaim peut se replier.** Il ne se bat donc pas jusqu'à la destruction totale. Quelque chose décide du repli.
+
+# PROPOSITIONS
+1. Doter chaque régiment engagé contre l'Essaim d'une équipe de récupération d'épaves.
+2. Étudier l'unité non identifiée signalée en arrière des lignes. Elle pourrait correspondre à une unité de commandement.
+3. Renforcer en priorité la défense des complexes d'extraction de noxilium des Mondes-Frontières.
+
+# SIGNATURES
+CNE Elias DORVAL, chef du bureau renseignement, 112e RI.
+Vu et transmis : COL Hadrien BRENNAN, chef de corps du 112e RI.
