@@ -1,0 +1,44 @@
+---
+reference: TRN-ANA-414-001
+titre: ÉTUDE — Comparaison du noxilium de l'Essaim avec les gisements impériaux
+date: 414.10.17
+emetteur: Bureau du Sceau
+etiquettes: noxilium, Essaim, EMNA, origine, motif, scellé, Trône
+---
+# AVERTISSEMENT
+Document placé sous Sceau Impérial. Consultation réservée à l'Empereur et aux personnes qu'il désigne nominativement. Exemplaire unique.
+Le Haut Conseil n'a pas connaissance de ce document.
+
+# OBJET
+Répondre à l'ordre du Cabinet du Trône du 414.09.30 : comparer les 17 cristaux de noxilium extraits des carcasses de l'Essaim (HDM-ANA-414-007) avec les gisements analysés depuis 109 (TRN-ANA-109-001, TRN-ANA-131-002).
+Les cristaux ont été retirés à la Division de Recherches sous couvert d'un contrôle de sécurité, puis remplacés par des cristaux épuisés d'origine impériale.
+
+# RÉSULTATS
+**Composition isotopique.** Identique à celle des gisements impériaux. Le noxilium de l'Essaim et celui de l'Impérium ont la même origine.
+**Taille.** La taille des cristaux de l'Essaim est d'une précision que nous ne savons pas reproduire. Elle confirme que leurs auteurs maîtrisent le noxilium bien mieux que nous.
+**Motif interne.** C'est le résultat essentiel de cette étude.
+Dans les gisements impériaux, le motif de 0,7 mm est identique d'un cristal à l'autre, partout.
+Dans les cristaux de l'Essaim, il est différent d'une unité à l'autre. Les variations sont ordonnées. Elles se répètent par groupes, selon le type d'unité : les 9 Ravageurs partagent les mêmes variations, les 3 Trancheurs en partagent d'autres.
+
+# INTERPRÉTATION
+Le motif de 0,7 mm est un support d'information.
+Dans les gisements impériaux, il est vierge, comme une page blanche. Dans les cristaux de l'Essaim, il est écrit. Ce qui y est écrit dépend du rôle de l'unité : le motif contiendrait ses instructions, ou une partie de ce qui la fait fonctionner.
+Le noxilium n'a donc pas été conçu d'abord comme une source d'énergie. C'est un matériau destiné à porter de l'information, et l'énergie qu'il contient sert à la faire fonctionner. Depuis 300 ans, l'Impérium n'en utilise que la moitié.
+
+# CONSÉQUENCES
+**L'Essaim ne vient pas prendre nos ressources. Il vient récupérer les siennes.** Les gisements déposés il y a 220 millions d'années semblent être des réserves, et l'Essaim leur utilisateur. Leur densité augmente vers les Mondes-Frontières, d'où l'Essaim est venu.
+**Chaque pile impériale est un cristal vierge.** Rien n'indique que l'Essaim puisse lire ou écrire dans nos piles à distance. Rien n'indique non plus qu'il ne le puisse pas. Les capacités de guerre électronique du Corrupteur (L07) doivent être étudiées sous cet angle en priorité.
+**Le lien entre l'Essaim et les créateurs du noxilium n'est pas établi.** L'Essaim peut être leur œuvre, leur héritier, ou une force qui a découvert leurs réserves avant nous.
+
+# RECOMMANDATIONS
+1. Ne pas informer le Haut Conseil. La révélation que toute l'énergie de l'Impérium repose sur la matière de l'ennemi pourrait provoquer la panique et paralyser la décision, au moment où une réponse rapide est nécessaire.
+2. Soutenir par tous les moyens la proposition de trêve avec la Coalition. La défense des gisements des Mondes-Frontières n'est plus une question économique : c'est une question de survie.
+3. Tenter de lire les motifs des cristaux de l'Essaim. Comprendre ce qui y est écrit, c'est comprendre comment l'Essaim pense.
+4. Vérifier en secret que les piles impériales ne sont pas modifiées sur les théâtres où l'Essaim est présent.
+
+# DÉCISION IMPÉRIALE
+Annotation manuscrite de l'Empereur, portée en marge du document le 414.10.20 :
+« Vu. Recommandations 1 à 4 approuvées. La trêve sera proposée. Le secret est maintenu, y compris envers le Haut Conseil. »
+
+# DIFFUSION
+Exemplaire unique, conservé aux Archives du Trône.
