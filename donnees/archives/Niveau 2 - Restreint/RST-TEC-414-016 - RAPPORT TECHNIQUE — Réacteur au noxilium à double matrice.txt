@@ -1,0 +1,40 @@
+---
+reference: RST-TEC-414-016
+titre: RAPPORT TECHNIQUE — Réacteur au noxilium à double matrice
+date: 414.06.02
+emetteur: Corps Scientifique — Division de Recherches
+etiquettes: noxilium, énergie, réacteur, véhicules lourds, Support Lourd
+---
+# OBJET
+Fiche de synthèse sur le réacteur au noxilium à double matrice (RND), source d'énergie des véhicules lourds et des véhicules moyens armés de la Division de Support Lourd.
+
+# DESCRIPTION
+Le RND contient deux matrices de cellules stimulées en opposition de phase. Pendant que l'une libère son énergie, l'autre absorbe les instabilités. Ce couplage permet de doubler la puissance d'un réacteur compact sans augmenter le risque de décharge en cascade.
+Masse : environ 2,1 t. Il occupe tout le compartiment arrière des véhicules lourds.
+
+# PERFORMANCES
+Puissance : de 8 à 12 MW.
+Autonomie : de 4 à 6 semaines d'opérations.
+Le RND est le seul réacteur mobile capable d'alimenter à la fois la propulsion d'un véhicule lourd, son blindage actif et un armement à énergie de gros calibre.
+
+# EMPLOI
+Véhicules lourds de la Division de Support Lourd. Véhicules moyens armés d'un canon lourd. Pièces d'artillerie à énergie.
+
+# SYNCHRONISATION
+Les deux matrices doivent rester parfaitement synchronisées. Un équipage comprend toujours un technicien énergie qualifié, chargé de surveiller la synchronisation.
+En cas de désynchronisation, le système de pilotage coupe automatiquement les deux matrices. Le véhicule perd alors toute puissance pendant le redémarrage, qui dure environ 90 secondes.
+
+# SÉCURITÉ
+Une désynchronisation que la coupure automatique ne corrige pas peut provoquer la décharge simultanée des deux matrices. Le véhicule est alors détruit.
+Consigne : si le témoin de synchronisation passe au rouge et que la coupure ne se déclenche pas, évacuer immédiatement.
+
+# HISTORIQUE
+271 : premier RND, mis au point pour les premiers véhicules lourds.
+289 : adoption de la coupure automatique, après une série d'accidents en exercice.
+
+# NOTES
+[[3|Lors du deuxième contact avec l'Essaim, quatre RND se sont désynchronisés en même temps, sans cause mécanique identifiée. L'hypothèse d'une interférence produite par l'ennemi est à l'étude.]]
+
+# RÉFÉRENCES
+RST-TEC-414-014 : réacteur au noxilium.
+RST-TEC-414-015 : réacteur au noxilium compact.
