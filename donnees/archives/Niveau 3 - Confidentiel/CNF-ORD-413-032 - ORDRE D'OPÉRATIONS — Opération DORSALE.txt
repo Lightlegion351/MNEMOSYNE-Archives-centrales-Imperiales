@@ -1,0 +1,37 @@
+---
+reference: CNF-ORD-413-032
+titre: ORDRE D'OPÉRATIONS — Opération DORSALE
+date: 413.03.02
+emetteur: 41e RI — État-major — COL A. VENSEL
+etiquettes: DORSALE, Varkos III, Dorsal-7, Coalition, 41e RI, siège
+---
+# SITUATION
+**Forces insurgées.** Brigade Libre de Varkos, courant indépendantiste de la Coalition des Systèmes Libres. Entre 800 et 1 000 combattants, retranchés dans le complexe minier Dorsal-7 depuis la reprise de Haute-Varkos par nos forces (413.02.11). Armement léger, quelques véhicules légers, explosifs miniers. Emploi probable de piles P-2 piégées.
+**Forces amies.** 41e RI, renforcé d'une section de sapeurs et d'un détachement de la Division Médicale. Appui orbital : croiseur Vigilance, Division de Défense Stellaire du Corps Stellaire.
+**Population.** Environ 30 000 civils, entre Haute-Varkos et les cités minières du plateau. Aucun civil n'est signalé dans Dorsal-7.
+**Autorité civile.** Le légat du secteur de Varkos a demandé l'intervention et sera tenu informé de chaque phase.
+
+# MISSION
+Le 41e RI réduit le point d'appui insurgé de Dorsal-7 à compter du 413.03.03, afin de rétablir l'autorité impériale sur Varkos III et de remettre en service le complexe d'extraction de noxilium.
+
+# EXÉCUTION
+**Intention du chef de corps.** Isoler Dorsal-7, obtenir la reddition de la Brigade et préserver les installations d'extraction. L'assaut n'est donné qu'en dernier recours et sur mon ordre.
+**Phase 1, bouclage (J à J+3).** Encerclement complet du complexe, contrôle de toutes les issues de surface.
+**Phase 2, pression (J+4 et au-delà).** Resserrement progressif. Ouverture de pourparlers de reddition dès que l'adversaire en fait la demande.
+**Phase 3, assaut.** Sur ordre uniquement.
+**1re Cie.** Secteur nord. Tient le puits d'aération nord.
+**2e Cie.** Secteur sud. Tient la tranchée TULIPE et la zone intermédiaire.
+**3e Cie.** Secteur est. Réserve du chef de corps.
+**Section de sapeurs.** Reconnaissance des galeries connues. Aucune destruction d'installation sans mon ordre.
+**Vigilance.** Blocus orbital, interdiction de tout décollage depuis Varkos III, appui feu sur demande.
+**Règles d'engagement.** [[4|Conformément à la directive HDM-DIR-394-004.]] Aucun tir sur du personnel désarmé. Toute reddition est acceptée. Aucun accord avec l'adversaire sans autorisation.
+
+# SOUTIEN
+Poste de secours régimentaire au PC. Évacuation des blessés graves vers le Vigilance par navette. Ravitaillement par navette tous les deux jours.
+
+# COMMANDEMENT ET TRANSMISSIONS
+PC régimentaire : butte 214, 2 km au nord-ouest de Dorsal-7.
+Indicatifs : CHARDON (PC), CHARDON 1, 2 et 3 (compagnies), VEILLEUR (Vigilance).
+La fréquence de garde reste écoutée en permanence, y compris pour d'éventuels messages de l'adversaire.
+
+COL Aldric VENSEL, chef de corps du 41e RI.
