@@ -1,0 +1,24 @@
+---
+reference: CNF-DEP-413-003
+titre: DÉPOSITION — CNE Théa MARROW — réf. CNF-CTC-413-001
+date: 413.03.15
+emetteur: 41e RI — Bureau renseignement — CDT I. RESSAC
+etiquettes: déposition, Varkos III, cessez-le-feu, commandement, 41e RI
+---
+# IDENTITÉ
+Capitaine Théa MARROW, commandant la 1re Cie, puis le 41e RI par intérim à compter du 140705L. Entendue à bord du Vigilance le 413.03.15, à 1400 heure standard, par le CDT Ilona RESSAC.
+
+# DÉCLARATION
+« À 0705, le PC a été détruit et le colonel VENSEL a été tué. J'étais l'officier le plus ancien dans le grade. J'ai pris le commandement.
+Depuis le nord, je voyais le secteur sud. J'ai vu des insurgés désarmés courir vers nos lignes et se faire abattre dans le dos par ces engins. Ce ne sont pas nos ennemis qui mouraient là. C'étaient des humains.
+À 0730, la commandante KAEL a demandé un cessez-le-feu sur la fréquence de garde, pour défendre Dorsal-7 ensemble. La liaison avec la division était coupée. J'ai estimé que le seul moyen de sauver mes hommes était de tenir les galeries avec eux. J'ai accepté à 0731, et j'en ai rendu compte dès le rétablissement de la liaison, à 0748.
+J'assume cette décision. »
+
+# QUESTIONS
+**Connaissiez-vous les règles d'engagement applicables ?**
+« Oui. [[4|La directive HDM-DIR-394-004 m'interdisait de conclure un accord sans l'autorisation du Haut-Dôme.]] Je ne pouvais pas l'obtenir dans les délais. »
+**Referiez-vous le même choix ?**
+« Oui. »
+
+Lu, persiste et signe.
+CNE Théa MARROW. CDT Ilona RESSAC.
