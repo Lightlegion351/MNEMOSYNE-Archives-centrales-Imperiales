@@ -1,0 +1,44 @@
+---
+reference: TRN-ANA-131-002
+titre: ÉTUDE — Origine des cristaux de noxilium — Analyse des gisements découverts de 109 à 131
+date: 131.08.27
+emetteur: Bureau du Sceau — Dr Aurèle VANCE
+etiquettes: noxilium, origine, gisements, scellé, Trône
+---
+# AVERTISSEMENT
+Document placé sous Sceau Impérial. Consultation réservée à l'Empereur et aux personnes qu'il désigne nominativement. Exemplaire unique.
+
+# OBJET
+Appliquer à tous les gisements de noxilium découverts entre 109 et 131 le protocole d'analyse de TRN-ANA-109-001, conformément à la recommandation 3 approuvée par l'Empereur le 109.11.19.
+Ce travail a été mené par le Bureau du Sceau, créé en 110 au sein du Cabinet du Trône pour poursuivre l'étude dans le secret. Il compte quatre chercheurs. Aucun d'eux n'appartient à la Division de Recherches.
+
+# ÉCHANTILLONS
+1 140 échantillons, prélevés sur 23 gisements répartis sur 9 mondes et 2 ceintures d'astéroïdes. Les prélèvements ont été faits sous couvert de contrôles de qualité ordinaires. Les équipes d'extraction n'en connaissent pas le but.
+
+# RÉSULTATS
+**Composition isotopique.** Identique sur les 23 gisements, au millième près. Elle est la même que celle des échantillons de 109.
+**Motif interne.** Le motif de 0,7 mm est présent dans tous les échantillons, sans exception, et partout à l'identique.
+**Datation.** Sur chaque site, les cristaux sont plus anciens que la roche qui les contient. Tous les gisements ont été déposés à la même époque, il y a environ 220 millions d'années, à quelques milliers d'années près.
+**Traces de présence.** Les recherches menées autour des 23 sites n'ont révélé aucune construction, aucun outil, aucun reste. Le noxilium est la seule trace.
+
+# RÉPARTITION DES GISEMENTS
+Les gisements ne sont pas répartis au hasard. Leur densité augmente nettement à mesure que l'on s'éloigne du système solaire, dans une même direction : vers la périphérie de l'espace exploré.
+Nous n'avons trouvé aucune cause géologique ou astronomique capable d'expliquer cette répartition.
+
+# CONCLUSION
+L'hypothèse d'une origine artificielle, jugée la plus probable en 109, est désormais la seule qui rende compte de l'ensemble des résultats.
+Une intelligence inconnue a produit le noxilium et l'a déposé, en une seule fois, sur des dizaines de mondes. Elle l'a fait il y a 220 millions d'années, depuis une direction située au-delà des limites actuelles de l'Impérium.
+Nous ne savons ni pourquoi, ni si cette intelligence existe encore.
+
+# RECOMMANDATIONS
+1. Maintenir le secret. Le premier réacteur au noxilium vient d'entrer en service : l'Impérium bâtit désormais son avenir énergétique sur ce matériau. Le révéler maintenant ne permettrait pas d'y renoncer et sèmerait l'inquiétude.
+2. Poursuivre l'analyse de chaque nouveau gisement.
+3. Faire surveiller discrètement, par les explorateurs, toute découverte dans la direction où les gisements se densifient.
+4. Étudier la fonction du motif de 0,7 mm. Il est la seule partie du cristal dont nous ne comprenons pas le rôle.
+
+# DÉCISION IMPÉRIALE
+Annotation manuscrite de l'Empereur, portée en marge du document le 131.09.03 :
+« Vu. Recommandations approuvées. Le Bureau du Sceau est maintenu et rendra compte à mes successeurs comme à moi. »
+
+# DIFFUSION
+Exemplaire unique, conservé aux Archives du Trône.
