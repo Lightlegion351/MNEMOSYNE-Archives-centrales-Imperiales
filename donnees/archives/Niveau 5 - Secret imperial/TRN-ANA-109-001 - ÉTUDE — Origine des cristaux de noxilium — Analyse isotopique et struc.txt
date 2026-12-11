@@ -1,0 +1,49 @@
+---
+reference: TRN-ANA-109-001
+titre: ÉTUDE — Origine des cristaux de noxilium — Analyse isotopique et structurelle
+date: 109.11.04
+emetteur: Division de Recherches — Laboratoire de minéralogie, Dr Aurèle VANCE
+etiquettes: noxilium, origine, analyse isotopique, scellé, Trône
+---
+# AVERTISSEMENT
+Document placé sous Sceau Impérial par décision de l'Empereur du 109.11.19. Sa consultation est réservée à l'Empereur et aux personnes qu'il désigne nominativement. Toute copie est interdite. Tout résumé, même partiel, est interdit.
+Les conclusions de ce document n'ont jamais été publiées. La fiche publique sur le noxilium (EMP-TEC-414-012) n'en fait pas mention.
+
+# OBJET
+Rendre compte des analyses menées entre 108.02 et 109.10 sur 214 échantillons de noxilium prélevés sur le premier monde colonisé hors du système solaire, et de la conclusion qui en résulte : la structure du noxilium n'est pas compatible avec une formation naturelle.
+
+# MÉTHODE
+Les échantillons proviennent de 6 sites d'extraction distants de 40 à 1 900 km. Ils ont été soumis à :
+**Analyse isotopique** des éléments constitutifs du cristal.
+**Analyse structurelle** du réseau cristallin à l'échelle atomique.
+**Datation** des cristaux et des roches qui les contiennent.
+Chaque analyse a été répétée par deux équipes indépendantes, qui ignoraient les résultats de l'autre.
+
+# RÉSULTATS
+**Composition isotopique.** Les rapports isotopiques sont identiques dans les 214 échantillons, au millième près, quel que soit le site. Ils ne correspondent à aucun processus de formation des éléments connu dans les étoiles. Aucun minéral naturel connu ne présente une telle uniformité.
+**Structure du réseau.** Le réseau cristallin est parfaitement régulier sur toute la longueur des cristaux, jusqu'à 31 cm. Aucun défaut, aucune impureté, aucune dislocation n'a été relevé. Un cristal naturel en présente toujours.
+**Motif interne.** À intervalles réguliers de 0,7 mm, le réseau présente une variation ordonnée de sa structure, répétée à l'identique dans tous les échantillons. Elle ne joue aucun rôle connu dans le stockage de l'énergie. Sa fonction est inconnue.
+**Datation.** Les cristaux sont nettement plus anciens que les roches qui les entourent. Ils ne s'y sont donc pas formés : ils y ont été déposés, puis recouverts.
+
+# INTERPRÉTATION
+Deux hypothèses restent ouvertes :
+1. Un processus naturel inconnu de la science humaine, capable de produire des cristaux d'une perfection jamais observée ailleurs.
+2. Une origine artificielle. Le noxilium aurait été fabriqué, puis déposé dans la croûte de ce monde, par une intelligence inconnue et à une date très ancienne.
+Les deux équipes jugent la seconde hypothèse la plus cohérente avec l'ensemble des résultats. Aucune trace d'une telle intelligence n'a été trouvée.
+
+# RECOMMANDATIONS
+1. Ne pas publier ces résultats avant d'avoir confirmé ou écarté l'hypothèse artificielle. Une annonce prématurée pourrait susciter la panique ou compromettre l'exploitation du noxilium, dont dépend désormais le programme énergétique impérial.
+2. Poursuivre l'étude sous le sceau du secret, avec une équipe réduite.
+3. Analyser chaque nouveau gisement découvert selon le même protocole.
+4. Rechercher, sur et autour des sites d'extraction, toute trace d'une présence ancienne.
+
+# DÉCISION IMPÉRIALE
+Annotation manuscrite de l'Empereur, portée en marge du document le 109.11.19 :
+« Vu. Recommandations 1 à 4 approuvées. L'exploitation continue. Que ceci ne sorte pas de cette pièce. »
+
+# SUITES
+TRN-ANA-131-002 : analyse des gisements découverts entre 109 et 131. Résultats identiques sur tous les sites.
+TRN-ANA-414-001 : comparaison avec le noxilium relevé dans les carcasses de l'Essaim (voir HDM-ANA-414-007).
+
+# DIFFUSION
+Exemplaire unique, conservé aux Archives du Trône.
