@@ -1,0 +1,47 @@
+---
+reference: EMP-TEC-414-012
+titre: RAPPORT TECHNIQUE — Cristaux de noxilium
+date: 414.06.02
+emetteur: Corps Scientifique — Division de Recherches
+etiquettes: noxilium, énergie, matériaux, Corps Scientifique
+---
+# OBJET
+Fiche de synthèse sur les cristaux de noxilium, matériau à la base de l'ensemble des technologies énergétiques de l'Impérium. Elle remplace les fiches antérieures à 414.
+
+# DESCRIPTION
+Le noxilium est un minéral cristallin de couleur violet sombre, presque noir à la lumière naturelle. Ses cristaux bruts mesurent de quelques millimètres à une trentaine de centimètres. Exposés à un champ électromagnétique, ils émettent une faible lueur violette.
+**Densité** : environ 2,8 fois celle de l'eau.
+**Dureté** : élevée, comparable à celle du quartz.
+**Toxicité** : nulle à l'état intact.
+
+# PROPRIÉTÉS
+Le réseau cristallin du noxilium emmagasine une quantité d'énergie considérable. Soumis à une stimulation électromagnétique à sa fréquence de résonance, il la libère de façon progressive et contrôlable.
+**Densité énergétique** : plusieurs centaines de fois supérieure à celle des meilleures batteries chimiques connues avant sa découverte.
+**Émission** : aucune radiation dangereuse en fonctionnement normal.
+**Épuisement** : un cristal vidé de son énergie devient gris et friable. Il n'est pas rechargeable à ce jour.
+
+# GISEMENTS
+Le noxilium se forme dans la croûte de certains mondes rocheux et dans quelques ceintures d'astéroïdes. Aucun gisement n'a été trouvé dans le système solaire d'origine de l'Humanité.
+[[3|Les principaux gisements exploités sont situés dans les secteurs de Varkos, de Thessal et de la Marche d'Orion.]]
+[[4|Environ 70 % de la production impériale provient des Mondes-Frontières. Une interruption durable de leur approvisionnement mettrait en péril la production de la Division de Production en moins de deux ans.]]
+
+# MANIPULATION ET SÉCURITÉ
+Un cristal intact est stable et peut être manipulé sans protection. Un cristal fêlé ou brisé est dangereux : il peut libérer brutalement son énergie au contact d'un champ électromagnétique, même faible.
+Consignes :
+Ne jamais transporter un cristal fêlé à proximité d'un appareil électrique.
+Signaler tout cristal endommagé à l'officier technique de l'unité.
+Ne jamais tenter d'extraire un cristal d'un équipement endommagé.
+
+# HISTORIQUE
+102 : découverte des premiers cristaux sur le premier monde colonisé hors du système solaire.
+109 : première description de leurs propriétés énergétiques.
+118 : découverte de la méthode de stimulation par résonance.
+124 : mise au point de la pile au noxilium (voir EMP-TEC-414-013).
+131 : premier réacteur au noxilium.
+
+# NOTES
+[[4|Des traces de noxilium épuisé ont été relevées dans les carcasses d'unités L01 et L02 récupérées en 414. Leur rôle dans le fonctionnement de l'Essaim n'est pas établi. Voir HDM-ANA-414-007.]]
+[[5|L'analyse isotopique de 109 a conclu que la structure du noxilium est incompatible avec une formation naturelle. Ce résultat n'a jamais été publié. Voir TRN-ANA-109-001.]]
+
+# RÉFÉRENCES
+EMP-TEC-414-013 : Rapport technique, pile au noxilium.
