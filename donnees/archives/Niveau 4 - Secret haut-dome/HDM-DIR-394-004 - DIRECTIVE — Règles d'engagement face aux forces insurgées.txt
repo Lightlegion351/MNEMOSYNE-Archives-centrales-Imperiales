@@ -1,0 +1,29 @@
+---
+reference: HDM-DIR-394-004
+titre: DIRECTIVE — Règles d'engagement face aux forces insurgées
+date: 394.01.12
+emetteur: Haut Conseil — Haut-Dôme
+etiquettes: directive, règles d'engagement, Coalition, insurgés, prisonniers
+---
+# OBJET
+Fixer les règles d'engagement des Forces armées face aux forces insurgées de la Coalition des Systèmes Libres, déclarées ennemies de l'Humanité par décret impérial du 393.07.02.
+
+# PRINCIPES
+L'Humanité est une. L'insurgé est un ennemi, mais il reste un être humain : il doit être vaincu, pas exterminé.
+La force employée est proportionnée au but. Le but est le retour à l'ordre impérial, pas la vengeance.
+
+# RÈGLES
+**1. Statut.** Tout membre armé d'une formation insurgée est un combattant ennemi.
+**2. Reddition.** Toute reddition sans condition, individuelle ou collective, est acceptée. Le commandant sur place peut en négocier les modalités pratiques : heure, lieu, remise des armes, sort des blessés.
+**3. Accords.** Aucun commandant, quel que soit son grade, ne peut conclure avec des forces insurgées un cessez-le-feu, une trêve ou tout autre accord sans l'autorisation préalable du Haut-Dôme. Toute demande en ce sens est transmise sans délai par la voie hiérarchique.
+**4. Prisonniers.** Les insurgés capturés sont traités avec humanité et reçoivent les mêmes soins que nos blessés. Ils sont remis au DSGI pour interrogatoire, puis à la Justice impériale. Toute exécution sommaire est un crime.
+**5. Personnel désarmé.** Aucun tir sur un combattant désarmé, blessé ou qui se rend.
+**6. Civils.** Les populations civiles sont protégées. Les représailles collectives sont interdites.
+**7. Sanctions.** Toute infraction à la présente directive relève du conseil de guerre.
+
+# APPLICATION
+La présente directive s'applique à toutes les formations des Forces armées engagées contre des forces insurgées. Elle reste en vigueur jusqu'à son abrogation par le Haut-Dôme. Les chefs de corps en assurent la connaissance auprès de leurs officiers.
+
+Pour l'Empereur et par délégation :
+Le Haut Ministre.
+Le Chef de l'État-Major Impérial.
