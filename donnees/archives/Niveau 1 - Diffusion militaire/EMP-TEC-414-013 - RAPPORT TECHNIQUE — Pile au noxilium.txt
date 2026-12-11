@@ -1,0 +1,42 @@
+---
+reference: EMP-TEC-414-013
+titre: RAPPORT TECHNIQUE — Pile au noxilium
+date: 414.06.02
+emetteur: Corps Scientifique — Division de Recherches
+etiquettes: noxilium, énergie, équipement, pile, Corps Scientifique
+---
+# OBJET
+Fiche de synthèse sur la pile au noxilium, source d'énergie standard de l'équipement individuel et des petits appareils dans l'ensemble des Forces armées.
+
+# DESCRIPTION
+La pile au noxilium est une cellule scellée qui contient un cristal de noxilium taillé, maintenu dans une matrice de confinement. Un émetteur intégré stimule le cristal à sa fréquence de résonance. L'énergie libérée est convertie en courant électrique.
+Elle se présente sous la forme d'un cylindre métallique gris, marqué d'une bande violette et d'un témoin de charge.
+
+# MODÈLES EN SERVICE
+**P-1** : 0,4 kg. Équipements de communication, visées, lampes. Autonomie de plusieurs mois en usage normal.
+**P-2** : 1,1 kg. Armement individuel à énergie et équipements de terrain. Autonomie de plusieurs semaines en usage intensif.
+**P-3** : 6 kg. Armement collectif, drones, petits appareils médicaux.
+[[2|**P-3R** : version renforcée de la P-3, destinée aux unités de Support Lourd et à la Division d'Appui Aérien.]]
+
+# FONCTIONNEMENT
+La pile délivre un courant stable tant que le cristal n'est pas épuisé. Le témoin de charge passe du violet au gris à mesure que le cristal se vide.
+Une pile épuisée ne se recharge pas. Elle doit être remise au service du matériel, qui récupère la matrice de confinement pour la réutiliser.
+
+# SÉCURITÉ
+La matrice de confinement protège le cristal des chocs ordinaires. En cas de perforation ou d'écrasement, la pile peut libérer brutalement son énergie.
+Consignes :
+Ne jamais ouvrir une pile.
+Ne jamais utiliser une pile cabossée, fissurée ou dont le témoin clignote.
+Éloigner immédiatement de toute personne une pile qui chauffe anormalement.
+Ne jamais jeter une pile, même épuisée : la remettre au service du matériel.
+
+# HISTORIQUE
+124 : première pile au noxilium, au format P-3, réservée aux laboratoires.
+131 : les piles au noxilium servent de cellules de base au premier réacteur au noxilium.
+Le format P-1 est adopté par les Forces armées en 152. Le format P-2 devient le standard de l'armement individuel en 187.
+
+# NOTES
+[[3|Une pile endommagée peut être employée comme charge explosive improvisée. Des insurgés de la Coalition ont eu recours à ce procédé à plusieurs reprises depuis 393.]]
+
+# RÉFÉRENCES
+EMP-TEC-414-012 : Rapport technique, cristaux de noxilium.
