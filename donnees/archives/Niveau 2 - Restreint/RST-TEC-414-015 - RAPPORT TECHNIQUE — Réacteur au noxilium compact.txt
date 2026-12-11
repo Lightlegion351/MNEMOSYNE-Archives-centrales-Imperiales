@@ -1,0 +1,40 @@
+---
+reference: RST-TEC-414-015
+titre: RAPPORT TECHNIQUE — Réacteur au noxilium compact
+date: 414.06.02
+emetteur: Corps Scientifique — Division de Recherches
+etiquettes: noxilium, énergie, réacteur, véhicules, Corps Planétaire
+---
+# OBJET
+Fiche de synthèse sur le réacteur au noxilium compact (RNC), source d'énergie des véhicules légers et d'une partie des véhicules moyens du Corps Planétaire.
+
+# DESCRIPTION
+Le RNC réunit en un seul bloc scellé une matrice de cellules de petit format et son système de pilotage. C'est un réacteur sans entretien : il n'est jamais ouvert sur le terrain. Une fois épuisé, il est remplacé en entier.
+Masse : environ 380 kg. Dimensions : celles d'une grosse caisse de munitions.
+
+# PERFORMANCES
+Puissance : de 1,5 à 4 MW selon la version.
+Autonomie : de 6 à 10 semaines d'opérations pour un véhicule léger.
+Le RNC alimente la propulsion, le système anti-gravité de version 3 quand le véhicule en est équipé, les capteurs et l'armement de bord.
+
+# EMPLOI
+**Véhicules légers** : tous les modèles en service.
+**Véhicules moyens** : seulement les versions de transport et de reconnaissance. Les versions armées d'un canon lourd ont besoin d'un réacteur à double matrice.
+
+# REMPLACEMENT
+Le remplacement d'un RNC prend environ 40 minutes avec une équipe de trois mécaniciens et un engin de levage. Les RNC épuisés sont renvoyés à la Division de Production, qui récupère le bloc et le remplit de nouvelles cellules.
+
+# SÉCURITÉ
+Le bloc scellé résiste aux tirs d'armes légères. Un RNC perforé doit être considéré comme dangereux : risque de décharge en cascade dans les minutes qui suivent.
+Consigne : en cas de perforation du compartiment réacteur, évacuer le véhicule et s'en éloigner d'au moins 50 m.
+
+# HISTORIQUE
+246 : premier RNC, qui permet de remplacer les moteurs thermiques des véhicules légers.
+260 : tous les véhicules légers des Forces armées sont équipés de RNC.
+
+# NOTES
+Les compartiments réacteurs des véhicules légers sont la cible privilégiée des EMNA-L03a Sentinelles. Blindage additionnel en cours d'étude.
+
+# RÉFÉRENCES
+RST-TEC-414-014 : réacteur au noxilium.
+RST-TEC-414-016 : réacteur au noxilium à double matrice.
