@@ -1,0 +1,43 @@
+---
+reference: RST-TEC-414-014
+titre: RAPPORT TECHNIQUE — Réacteur au noxilium
+date: 414.06.02
+emetteur: Corps Scientifique — Division de Recherches
+etiquettes: noxilium, énergie, réacteur, vaisseaux, Corps Scientifique
+---
+# OBJET
+Fiche de synthèse sur le réacteur au noxilium, source d'énergie principale des vaisseaux, des stations orbitales et des installations au sol de l'Impérium.
+
+# DESCRIPTION
+Le réacteur au noxilium assemble un grand nombre de cellules, dérivées de la pile au noxilium, dans une enceinte de confinement blindée. Un système de pilotage stimule les cellules par groupes successifs, pour délivrer une puissance continue et stable.
+Les cellules sont disposées en rangées dans des compartiments séparés par des cloisons de confinement.
+
+# MODÈLES EN SERVICE
+**RN-S** : réacteur de station et d'installation au sol. De 50 à 400 MW selon le nombre de cellules. Alimente les cités, les usines et les stations orbitales.
+**RN-V** : réacteur de vaisseau. De 40 MW pour une frégate à plus de 900 MW pour un croiseur. Alimente la propulsion, les systèmes anti-gravité, l'armement et le bouclier.
+
+# FONCTIONNEMENT
+Le réacteur ne s'arrête jamais complètement : les cellules épuisées sont retirées et remplacées par rangées, pendant que les autres continuent de fonctionner. Un RN-V de croiseur consomme environ 3 000 cellules par an en service normal.
+Le réacteur fournit aussi l'énergie des systèmes anti-gravité. Sans lui, aucun vaisseau de plus de quelques tonnes ne pourrait quitter le sol d'une planète.
+
+# SÉCURITÉ
+Le risque principal est la décharge en cascade : une cellule qui se rompt libère brutalement son énergie, qui peut faire céder les cellules voisines. Les cloisons de confinement limitent ce risque à un seul compartiment.
+Consignes :
+Seul le personnel qualifié du service énergie peut accéder à l'enceinte du réacteur.
+Tout compartiment dont la température dépasse le seuil d'alerte est isolé et vidé de ses cellules.
+En cas d'alerte de cascade, évacuer les compartiments voisins sans attendre l'ordre.
+
+# HISTORIQUE
+131 : premier réacteur au noxilium, d'une puissance de 2 MW, mis en service dans un laboratoire de la Division de Recherches.
+158 : accident de la station orbitale Céleste-3. Une décharge en cascade détruit la station et cause 312 morts. Les cloisons de confinement deviennent obligatoires.
+160 : les premiers vaisseaux équipés de RN-V permettent l'expansion galactique.
+
+# NOTES
+[[3|Les réserves de cellules de remplacement de la Division de Défense Stellaire couvrent environ 18 mois d'opérations.]]
+[[5|Contrôle ordonné par TRN-ANA-414-001 : 4 000 cellules prélevées sur des vaisseaux engagés contre l'Essaim. Aucun motif modifié à ce jour. Contrôle à renouveler tous les six mois.]]
+
+# RÉFÉRENCES
+EMP-TEC-414-012 : cristaux de noxilium.
+EMP-TEC-414-013 : pile au noxilium.
+RST-TEC-414-015 : réacteur au noxilium compact.
+RST-TEC-414-016 : réacteur au noxilium à double matrice.
