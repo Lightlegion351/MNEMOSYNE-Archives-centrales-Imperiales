@@ -1,0 +1,50 @@
+---
+reference: HDM-ANA-414-007
+titre: ÉTUDE — Analyse des carcasses EMNA L01 et L02 — Source d'énergie et implications stratégiques
+date: 414.09.21
+emetteur: Corps Scientifique — Division de Recherches, avec le DSGI — Secteur du Renseignement
+etiquettes: Essaim, EMNA, L01, L02, carcasses, noxilium, stratégie
+---
+# OBJET
+Rendre compte de l'étude des premières carcasses d'unités de l'Essaim récupérées lors du troisième contact, à Caldre II (414.04.08), et en tirer les conséquences stratégiques.
+Ce document est classé au niveau IV en raison de ses conclusions sur l'approvisionnement en noxilium de l'Impérium.
+
+# RÉFÉRENCES
+CNF-CTC-413-001 : premier contact, Varkos III.
+CNF-CTC-414-003 : troisième contact, Caldre II.
+EMP-TEC-414-012 : rapport technique, cristaux de noxilium.
+
+# ÉCHANTILLONS
+17 carcasses récupérées, toutes endommagées :
+**L01** : 14 carcasses (9 Ravageurs, 3 Trancheurs, 2 Éclaireurs).
+**L02** : 3 carcasses partielles (2 Briseurs, 1 Fracasseur).
+Aucune autre famille n'a pu être récupérée. Les plateformes lourdes ont été détruites par l'appui aérien, et les Récolteurs ont emporté la plupart des épaves avant l'arrivée de nos équipes.
+
+# RÉSULTATS
+**Structure.** Le blindage est un alliage métallique d'une composition inconnue, plus léger et plus résistant que les alliages impériaux. Il ne porte aucun marquage, aucun numéro, aucune trace d'assemblage visible.
+**Capteur optique.** L'« œil » à point rouge est un capteur multispectral. Il perçoit la lumière visible, l'infrarouge et une partie des ondes radio.
+**Tige dorsale.** La tige verticale présente sur la plupart des châssis est une antenne. Elle émet et reçoit sur une bande de fréquences très basses, que nos équipements ne surveillaient pas. Cela explique qu'aucune communication de l'Essaim n'ait été détectée en 413.
+**Compartiment de collecte.** Les L01 possèdent un compartiment interne contenant des résidus organiques broyés et partiellement décomposés. Il confirme que les unités de base participent à la récolte de la biomasse.
+**Source d'énergie.** Chaque carcasse contient un noyau énergétique scellé. Tous les noyaux examinés renferment un cristal de noxilium épuisé, devenu gris et friable.
+
+# LE NOXILIUM DE L'ESSAIM
+Les cristaux retrouvés sont du noxilium au sens strict : leur composition est identique à celle des gisements exploités par l'Impérium.
+Ils ont été taillés avec une précision très supérieure aux capacités de la Division de Production. Les faces sont planes au niveau atomique.
+La technique de stimulation employée par l'Essaim reste inconnue. Elle semble extraire du cristal plus d'énergie que nos propres piles.
+[[5|Note du Cabinet du Trône, 414.09.30 : le motif interne de 0,7 mm décrit en TRN-ANA-109-001 est présent dans les 17 cristaux, à l'identique. Comparaison détaillée ordonnée : TRN-ANA-414-001. Ce point ne doit pas être porté à la connaissance du Haut Conseil.]]
+
+# IMPLICATIONS STRATÉGIQUES
+**L'Essaim dépend du noxilium.** Sans lui, ses unités ne peuvent pas fonctionner. Il doit donc s'en procurer en permanence.
+**Les mondes attaqués sont des mondes à noxilium.** Varkos III, deuxième producteur du secteur, et Caldre II abritent tous deux des gisements exploités. Le lieu du deuxième contact fait l'objet d'une vérification.
+**L'Essaim vise nos ressources.** Environ 70 % du noxilium impérial est extrait dans les Mondes-Frontières, c'est-à-dire là où l'Essaim est apparu et là où la Coalition est implantée.
+**Conséquence.** La guerre civile empêche de défendre les gisements des Mondes-Frontières. Tant qu'elle dure, l'Impérium et la Coalition se disputent les mines que l'Essaim est venu prendre.
+
+# RECOMMANDATIONS
+1. Placer sous protection renforcée tous les gisements de noxilium des Mondes-Frontières.
+2. Recenser les gisements situés près des zones de contact et évaluer les prochaines cibles probables de l'Essaim.
+3. Mettre en place l'écoute permanente des très basses fréquences sur tous les théâtres.
+4. Confier à la Division de Recherches l'étude de la technique de stimulation de l'Essaim, qui pourrait améliorer nos propres piles.
+5. Soumettre au Haut Conseil l'ouverture de négociations avec la Coalition, en vue d'une trêve permettant la défense commune des gisements.
+
+# DIFFUSION
+Haut Conseil. Chef de l'État-Major Impérial. Direction du DSGI. Direction du Corps Scientifique.
