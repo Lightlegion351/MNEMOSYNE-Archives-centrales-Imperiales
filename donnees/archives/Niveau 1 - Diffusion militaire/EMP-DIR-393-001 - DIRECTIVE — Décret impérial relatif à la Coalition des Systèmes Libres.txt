@@ -1,0 +1,35 @@
+---
+reference: EMP-DIR-393-001
+titre: DIRECTIVE — Décret impérial relatif à la Coalition des Systèmes Libres
+date: 393.07.02
+emetteur: Le Trône — Haut-Dôme
+etiquettes: décret, Coalition, guerre civile, état d'exception, 393
+---
+# PRÉAMBULE
+Nous, Empereur de l'Humanité, dix-huitième de la Lignée Impériale,
+Considérant l'assassinat de Notre prédécesseur au Haut-Dôme le 393.05.17 ;
+Considérant que la Coalition dite des Systèmes Libres a revendiqué cet acte comme le début de sa lutte contre l'Impérium ;
+Considérant que l'unité de l'Humanité est le fondement de l'Impérium, et que nul ne peut y porter atteinte par les armes ;
+Le Haut Conseil entendu,
+Décrétons :
+
+# ARTICLE 1
+La Coalition des Systèmes Libres, ses formations armées et tous ceux qui les dirigent sont déclarés ennemis de l'Humanité.
+
+# ARTICLE 2
+Toute participation à une formation armée de la Coalition, tout soutien matériel ou financier qui lui est apporté, relève de la Justice impériale.
+
+# ARTICLE 3
+Tout membre de la Coalition qui dépose les armes et se présente aux autorités impériales avant le 393.12.31 bénéficie d'une amnistie, à l'exception des auteurs et complices de l'assassinat du 393.05.17.
+
+# ARTICLE 4
+L'état d'exception est proclamé sur les Mondes-Frontières. Le Ministère des Mondes désigne les secteurs placés sous l'autorité d'un légat. Dans ces secteurs, les conseils planétaires sont suspendus jusqu'au retour de l'ordre.
+
+# ARTICLE 5
+Les Forces armées sont chargées de rétablir l'autorité impériale. Le Haut Conseil fixera par directive les règles d'engagement applicables face aux forces insurgées.
+
+# ARTICLE 6
+Le présent décret est lu sur tous les mondes de l'Impérium et affiché dans toutes les garnisons.
+
+Donné au Haut-Dôme, le 393.07.02.
+Par l'Empereur.
