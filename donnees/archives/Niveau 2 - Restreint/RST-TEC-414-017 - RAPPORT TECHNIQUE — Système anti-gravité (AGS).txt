@@ -1,0 +1,48 @@
+---
+reference: RST-TEC-414-017
+titre: RAPPORT TECHNIQUE — Système anti-gravité (AGS)
+date: 414.06.02
+emetteur: Corps Scientifique — Division de Recherches
+etiquettes: anti-gravité, AGS, noxilium, vaisseaux, aéronefs, Corps Scientifique
+---
+# OBJET
+Fiche de synthèse sur le système anti-gravité (AGS, de l'ancien terme Anti-Gravity System), qui permet aux vaisseaux, aux aéronefs et à certains véhicules de s'affranchir de la pesanteur.
+
+# PRINCIPE
+L'AGS produit, à partir de l'énergie du noxilium, un champ qui s'oppose à l'attraction gravitationnelle. Il réduit le poids apparent de tout ce qui se trouve dans ce champ, jusqu'à l'annuler.
+L'AGS ne propulse pas : il allège. Le déplacement est assuré par les moteurs du véhicule. Un aéronef sans moteur mais équipé d'un AGS reste immobile en l'air.
+
+# VERSIONS
+**AGS-A, prototype (144).** Premier système fonctionnel. Il ne soulevait que quelques centaines de kilos et consommait l'énergie d'un réacteur entier. Il n'a jamais quitté les laboratoires.
+**AGS-B, version 2 (178).** Consommation divisée par six. Il permet le décollage et l'atterrissage des vaisseaux sans piste ni propulseurs de poussée. C'est lui qui a rendu possible le transport régulier de troupes et de matériel entre l'orbite et la surface.
+**AGS-C, version 3 (213).** Champ stable, même en mouvement rapide ou par vent violent. Il équipe les aéronefs de la Division d'Appui Aérien, les véhicules à sustentation et les navettes de la Division de Défense Stellaire. C'est la seule version en service aujourd'hui.
+
+# ALIMENTATION
+L'AGS fonctionne exclusivement à l'énergie du noxilium. Il est alimenté par le réacteur du vaisseau ou du véhicule : RN-V pour les vaisseaux, réacteur compact pour les aéronefs légers et les véhicules à sustentation.
+Il consomme en moyenne un quart de l'énergie produite par le réacteur. En combat, l'énergie peut être réduite au profit de l'armement ou du bouclier, au prix d'une perte d'altitude.
+
+# LIMITES
+**Altitude.** L'efficacité du champ diminue à mesure qu'on s'éloigne de la surface d'une planète. Au-delà de l'atmosphère, l'AGS est inutile et le relais est pris par la propulsion spatiale.
+**Masse.** Plus la masse à alléger est grande, plus la consommation augmente. Les véhicules lourds du Corps Planétaire ne sont pas équipés d'AGS : leur réacteur ne suffirait pas.
+**Interférences.** Un champ électromagnétique puissant peut déstabiliser le champ anti-gravité.
+
+# SÉCURITÉ
+Une perte du champ provoque la chute immédiate du véhicule. Tous les aéronefs et navettes portent deux AGS indépendants : si l'un tombe en panne, l'autre prend le relais.
+Consignes :
+Ne jamais couper les deux AGS en vol, même pour économiser l'énergie.
+En cas d'alarme d'instabilité, réduire l'altitude sans attendre.
+Ne jamais stationner sous un véhicule en sustentation.
+
+# HISTORIQUE
+144 : AGS-A, premier prototype.
+178 : AGS-B. Premiers vaisseaux capables de se poser sur une planète sans infrastructure.
+213 : AGS-C. Naissance de l'infanterie aéroportée et des aéronefs d'appui modernes.
+
+# NOTES
+[[3|L'EMNA-L05a Récolteur se déplace en sustentation. Observé à distance, son système semble consommer une fraction de l'énergie d'un AGS-C pour une masse comparable. Aucune carcasse de Récolteur n'a été récupérée à ce jour.]]
+[[4|Lors du troisième contact, à Caldre II, l'aéronef perdu a subi une perte simultanée de ses deux AGS, sans avoir été touché. Une interférence produite par l'ennemi est envisagée. Voir CNF-CTC-414-003.]]
+
+# RÉFÉRENCES
+EMP-TEC-414-012 : cristaux de noxilium.
+RST-TEC-414-014 : réacteur au noxilium.
+RST-TEC-414-015 : réacteur au noxilium compact.
