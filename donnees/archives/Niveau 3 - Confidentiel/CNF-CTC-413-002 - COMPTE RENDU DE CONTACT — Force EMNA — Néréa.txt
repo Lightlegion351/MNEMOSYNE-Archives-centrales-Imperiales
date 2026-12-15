@@ -1,0 +1,68 @@
+---
+reference: CNF-CTC-413-002
+titre: COMPTE RENDU DE CONTACT — Force EMNA — Néréa
+date: 413.06.30
+emetteur: 7e Brigade d'Infanterie — Bureau renseignement — CDT L. SAVINE
+etiquettes: contact, Néréa, Thessal, Essaim, biomasse, Monolithe, Assimilateur, 7e Brigade
+---
+# OBJET
+Compte rendu de l'engagement du 413.06.22 au 413.06.26 sur Néréa, monde agricole du secteur de Thessal, contre une force de l'Essaim. C'est le deuxième contact avec cette force après Varkos III, et le plus meurtrier à ce jour.
+Heures en heure locale de Néréa (L).
+
+# DESTINATAIRES
+Monsieur le général commandant la Division d'Infanterie, Corps Planétaire.
+Copies : DSGI, Secteur du Renseignement. Corps Scientifique, Division de Recherches.
+
+# RÉFÉRENCES
+(a) CNF-CTC-413-001, compte rendu du premier contact, Varkos III.
+
+# SITUATION AVANT L'ENGAGEMENT
+**Néréa.** Monde agricole des Mondes-Frontières, 1,4 million d'habitants. Grenier du secteur de Thessal. Aucun gisement de noxilium connu.
+**Forces amies.** 7e Brigade d'Infanterie (GAL R. OSTEN) : 23e, 58e et 104e RI, renforcés du 14e Régiment de Support Lourd et de deux escadrilles de la Division d'Appui Aérien. Effectif total : 5 640 personnels. Appui orbital : frégates Constance et Héron, Division de Défense Stellaire.
+**Mission.** Défendre Néréa après l'alerte lancée à la suite de Varkos III, et protéger l'évacuation de la population.
+**Alerte.** Le 413.06.20, la Division de Défense Stellaire détecte 31 objets en approche du système. Les leçons de Varkos III permettent de les identifier comme une force hostile.
+
+# DÉROULEMENT DES FAITS
+220610L : atterrissage de plusieurs structures de la taille d'un immeuble dans les plaines du sud. Elles libèrent des milliers d'unités. Identification : la « structure » signalée à Varkos III est un engin de transport.
+220900L : premiers assauts sur le 58e RI. Engins à quatre pattes connus depuis Varkos III, appuyés par des tirs indirects.
+221430L : apparition d'engins noirs invisibles jusqu'au contact. Ils déciment les postes isolés du 23e RI.
+230200L : plusieurs officiers supérieurs sont tués dans leur PC par des tirs de précision venus de très loin, dont le chef de corps du 104e RI.
+231100L : quatre véhicules lourds du 14e RSL perdent toute puissance au même instant, sans avoir été touchés. Un engin de taille moyenne est observé à proximité. Pannes de communication et de visée sur tout le secteur est.
+241600L : une unité gigantesque est signalée dans les plaines agricoles du sud. Les cultures, les forêts et les corps disparaissent à son passage. Le sol qu'elle laisse est gris et nu.
+250800L : ordre de repli général vers les zones d'évacuation.
+261900L : dernière navette. Néréa est abandonnée.
+
+# FORCES HOSTILES OBSERVÉES
+Volume estimé : plus de 20 000 unités (cotation B2).
+**Déjà connues** : engins à quatre pattes de Varkos III, engins blancs collecteurs, plateformes lourdes à six pattes.
+**Nouvelles** :
+Engins de transport en forme d'immeuble, de plusieurs étages.
+Engins noirs à camouflage optique, au tir ou au corps-à-corps.
+Engins à long canon blanc, tirant de très loin.
+Plateformes lourdes équipées d'un lance-missiles ou d'un très long canon.
+Engin de taille moyenne associé aux pannes électroniques.
+Unité géante qui détruit et absorbe toute matière vivante.
+Grands engins chasseurs, à camouflage optique, qui visent les officiers.
+Engins immobiles en retrait des combats, autour desquels les assauts semblent s'organiser.
+
+# BILAN
+**Pertes amies** : 2 870 tués, 1 230 disparus, 940 blessés. Les 23e et 104e RI ne sont plus en état de combattre.
+**Matériel** : 4 véhicules lourds détruits après la perte de puissance de leur réacteur. 9 aéronefs perdus.
+**Population** : environ 310 000 civils évacués. Le sort des autres habitants est inconnu.
+**Force hostile** : environ 3 000 unités détruites (cotation C3). Aucune épave récupérée, toutes ont été emportées par les engins blancs.
+
+# ENSEIGNEMENTS
+**1. L'Essaim cible la vie elle-même.** Néréa n'a pas de noxilium. L'unité géante a dépouillé les plaines agricoles de toute matière vivante. L'Essaim récolte la biomasse.
+**2. L'Essaim vise le commandement.** Les PC et les officiers ont été traqués de façon méthodique.
+**3. L'Essaim sait perturber nos systèmes.** Les pannes simultanées de réacteurs et de communications ne peuvent pas être accidentelles.
+**4. L'Essaim est organisé.** Certains engins ne combattent pas mais semblent diriger les autres.
+
+# PROPOSITIONS
+1. Établir une classification officielle de toutes les unités observées.
+2. Évacuer préventivement les mondes agricoles proches des zones de contact.
+3. Protéger les réacteurs et les communications contre les interférences.
+4. Disperser les PC et ne plus regrouper les officiers supérieurs.
+
+# SIGNATURES
+CDT Lucien SAVINE, chef du bureau renseignement, 7e Brigade d'Infanterie.
+Vu et transmis : GAL Ruth OSTEN, commandant la 7e Brigade d'Infanterie.
