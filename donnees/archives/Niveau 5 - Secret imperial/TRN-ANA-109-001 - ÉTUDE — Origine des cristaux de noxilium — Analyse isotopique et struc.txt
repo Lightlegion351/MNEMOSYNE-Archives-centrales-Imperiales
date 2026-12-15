@@ -7,7 +7,7 @@ etiquettes: noxilium, origine, analyse isotopique, scellé, Trône
 ---
 # AVERTISSEMENT
 Document placé sous Sceau Impérial par décision de l'Empereur du 109.11.19. Sa consultation est réservée à l'Empereur et aux personnes qu'il désigne nominativement. Toute copie est interdite. Tout résumé, même partiel, est interdit.
-Les conclusions de ce document n'ont jamais été publiées. La fiche publique sur le noxilium (EMP-TEC-414-012) n'en fait pas mention.
+Note des Archives du Trône (414) : les conclusions de ce document n'ont jamais été publiées. La fiche publique sur le noxilium (EMP-TEC-414-012) n'en fait pas mention.
 
 # OBJET
 Rendre compte des analyses menées entre 108.02 et 109.10 sur 214 échantillons de noxilium prélevés sur le premier monde colonisé hors du système solaire, et de la conclusion qui en résulte : la structure du noxilium n'est pas compatible avec une formation naturelle.
@@ -41,7 +41,7 @@ Les deux équipes jugent la seconde hypothèse la plus cohérente avec l'ensembl
 Annotation manuscrite de l'Empereur, portée en marge du document le 109.11.19 :
 « Vu. Recommandations 1 à 4 approuvées. L'exploitation continue. Que ceci ne sorte pas de cette pièce. »
 
-# SUITES
+# SUITES (ajoutées par les Archives du Trône)
 TRN-ANA-131-002 : analyse des gisements découverts entre 109 et 131. Résultats identiques sur tous les sites.
 TRN-ANA-414-001 : comparaison avec le noxilium relevé dans les carcasses de l'Essaim (voir HDM-ANA-414-007).
 
