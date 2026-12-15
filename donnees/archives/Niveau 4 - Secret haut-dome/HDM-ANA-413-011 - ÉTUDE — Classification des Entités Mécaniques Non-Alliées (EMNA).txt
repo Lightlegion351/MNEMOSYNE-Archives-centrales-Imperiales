@@ -1,0 +1,58 @@
+---
+reference: HDM-ANA-413-011
+titre: ÉTUDE — Classification des Entités Mécaniques Non-Alliées (EMNA)
+date: 413.08.15
+emetteur: DSGI — Secteur du Renseignement, avec le Corps Scientifique
+etiquettes: EMNA, classification, Essaim Zéro, Nexus, doctrine
+---
+# OBJET
+Établir la classification officielle des unités de la force hostile rencontrée à Varkos III et à Néréa, demandée par les deux comptes rendus de contact. Fixer le nom de cette force et le niveau de diffusion de chaque information.
+
+# RÉFÉRENCES
+CNF-CTC-413-001 : premier contact, Varkos III.
+CNF-CTC-413-002 : deuxième contact, Néréa.
+
+# DÉNOMINATION
+La force hostile reçoit le nom officiel d'**Essaim Zéro**. Il reprend l'expression employée par les survivants de Varkos III, « l'Essaim », et le nom donné au premier contact, « Contact Zéro ».
+Ses unités sont désignées **EMNA**, pour Entités Mécaniques Non-Alliées.
+
+# PRINCIPE DE CLASSIFICATION
+Les unités sont classées selon leur degré d'autonomie décisionnelle, et non selon leur taille ou leur armement :
+**Linéaires (L)** : unités qui exécutent. Elles ne prennent aucune initiative observable et forment l'essentiel des forces.
+**Vectorielles (V)** : unités qui relaient et commandent localement. Leur présence modifie le comportement des Linéaires autour d'elles.
+**Nexus (N)** : niveau hypothétique. Aucune unité de ce type n'a été observée.
+Chaque désignation suit la forme NIVEAU, FAMILLE, VARIANTE et nom d'usage : EMNA-L01b « Ravageur ».
+
+# UNITÉS LINÉAIRES
+Familles L01 à L07, soit 17 types. Toutes ont été observées à Varkos III ou à Néréa. Leurs fiches d'identification sont diffusées au niveau I.
+Le Corrupteur (L07) est désigné d'après les pannes de Néréa. Sa silhouette n'a pas pu être relevée avec précision.
+
+# UNITÉS VECTORIELLES
+**V01 Coordinateur.** Engin immobile observé en retrait des combats à Néréa. Les assauts s'organisent autour de lui. Rôle de « capitaine » sur le terrain.
+**V02 Monolithe.** Engin de transport de troupes en forme d'immeuble de plusieurs étages. Correspond à la « structure » signalée à Varkos III.
+**V03 Assimilateur.** Plus grande unité connue. Récolte la biomasse et la transforme. Le sol qu'elle laisse derrière elle est stérile.
+**V04 Faucheur.** Chasseur-tueur lourd, à camouflage optique et canon de précision. Il traque les cibles prioritaires, en particulier les officiers. Souvent accompagné de Traqueurs et de Lacérateurs.
+Leurs fiches sont diffusées au niveau II, pour ne pas inquiéter la troupe sur la traque des officiers.
+
+# HYPOTHÈSE NEXUS
+**EMNA-N01 « Zéro ».** Unité ou réseau supposé qui coordonnerait l'Essaim dans son ensemble.
+Arguments :
+L'Essaim a frappé Varkos III et Néréa, distants de plusieurs années-lumière, avec des tactiques identiques et une adaptation rapide entre les deux combats.
+Les Coordinateurs dirigent localement, mais rien n'explique comment l'Essaim choisit ses cibles entre les mondes.
+Aucune communication entre unités n'a été détectée à ce jour.
+Si une telle unité existe, sa neutralisation pourrait provoquer l'effondrement de tout l'Essaim.
+Cette hypothèse est classée au niveau IV. Elle ne doit pas être diffusée, pour ne pas créer de faux espoirs ni orienter la troupe vers une cible qui n'existe peut-être pas.
+
+# NIVEAUX DE DIFFUSION
+Niveau I : existence de l'Essaim, désignation EMNA, fiches des unités Linéaires.
+Niveau II : fiches des unités Vectorielles.
+Niveau III : comptes rendus de contact, pertes réelles.
+Niveau IV : hypothèse Nexus, projections stratégiques.
+
+# RECOMMANDATIONS
+1. Diffuser sans délai les fiches de niveau I à toutes les forces.
+2. Mettre en place une écoute de toutes les bandes de fréquences, pour détecter les communications de l'Essaim.
+3. Récupérer en priorité des carcasses, à commencer par celles des Vectorielles.
+4. Créer au DSGI une cellule permanente dédiée à l'Essaim.
+
+DSGI, Secteur du Renseignement.
