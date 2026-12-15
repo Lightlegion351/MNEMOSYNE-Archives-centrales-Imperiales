@@ -10,7 +10,7 @@ Compte rendu de l'engagement du 41e RI sur Varkos III le 413.03.14, au cours duq
 
 # DESTINATAIRES
 Monsieur le Commandant la Division d'Infanterie.
-Copies : DSGI, Direction de l'analyse des menaces. État-major du Corps Stellaire (pour information).
+Copies : DSGI, Secteur du Renseignement. État-major du Corps Stellaire (pour information).
 
 # RÉFÉRENCES
 (a) CNF-ORD-413-032, ordre d'opérations, Opération DORSALE.
@@ -18,7 +18,7 @@ Copies : DSGI, Direction de l'analyse des menaces. État-major du Corps Stellair
 (c) CNF-REN-413-139, message initial du 413.03.14, 1720L.
 
 # SITUATION AVANT L'ENGAGEMENT
-**Forces amies.** 41e RI (COL VENSEL), 1 214 personnels, renforcé d'une section de sapeurs et d'un détachement de la Division Médicale. Appui orbital : croiseur Vigilance, Division Expéditionnaire du Corps Stellaire. Mission : réduire le complexe minier Dorsal-7, dernier point d'appui insurgé de Varkos III (réf. a).
+**Forces amies.** 41e RI (COL VENSEL), 1 214 personnels, renforcé d'une section de sapeurs et d'un détachement de la Division Médicale. Appui orbital : croiseur Vigilance, Division de Défense Stellaire du Corps Stellaire. Mission : réduire le complexe minier Dorsal-7, dernier point d'appui insurgé de Varkos III (réf. a).
 **Forces insurgées.** Brigade Libre de Varkos, courant indépendantiste de la Coalition des Systèmes Libres. Environ 900 combattants retranchés dans Dorsal-7, commandés par Sera KAEL. Siège en cours depuis le 413.03.03. Pourparlers de reddition ouverts depuis le 413.03.12.
 **Population.** Environ 30 000 civils, entre Haute-Varkos et les cités minières du plateau.
 **Indices préalables.** Aucun avant les faits. L'exploitation des capteurs du Vigilance fait apparaître, le 413.03.12 vers 0300L, l'entrée atmosphérique de 9 objets au sud du continent, alors classés comme débris météoritiques.
