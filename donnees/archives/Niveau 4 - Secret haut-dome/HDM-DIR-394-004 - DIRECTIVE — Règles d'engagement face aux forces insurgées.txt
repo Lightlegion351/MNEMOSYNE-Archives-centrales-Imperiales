@@ -6,7 +6,7 @@ emetteur: Haut Conseil — Haut-Dôme
 etiquettes: directive, règles d'engagement, Coalition, insurgés, prisonniers
 ---
 # OBJET
-Fixer les règles d'engagement des Forces armées face aux forces insurgées de la Coalition des Systèmes Libres, déclarées ennemies de l'Humanité par décret impérial du 393.07.02.
+Fixer les règles d'engagement des Forces armées face aux forces insurgées de la Coalition des Systèmes Libres, déclarées ennemies de l'Humanité par décret impérial du 393.07.02 (EMP-DIR-393-001).
 
 # PRINCIPES
 L'Humanité est une. L'insurgé est un ennemi, mais il reste un être humain : il doit être vaincu, pas exterminé.
