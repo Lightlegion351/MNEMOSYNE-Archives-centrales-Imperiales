@@ -1,0 +1,49 @@
+---
+reference: HDM-DIR-415-002
+titre: DIRECTIVE — Proposition de trêve à la Coalition des Systèmes Libres
+date: 415.02.03
+emetteur: Haut Conseil — Haut-Dôme
+etiquettes: trêve, Coalition, négociation, Essaim, noxilium, Sera Kael
+---
+# OBJET
+Arrêter la décision du Haut Conseil de proposer une trêve à la Coalition des Systèmes Libres, fixer le texte de la proposition et les limites dans lesquelles les négociateurs impériaux peuvent s'engager.
+
+# RÉFÉRENCES
+EMP-DIR-393-001 : décret impérial relatif à la Coalition.
+HDM-DIR-394-004 : règles d'engagement face aux forces insurgées.
+HDM-ANA-413-011 : classification des EMNA.
+HDM-ANA-414-007 : analyse des carcasses EMNA.
+
+# CONTEXTE
+En moins de deux ans, l'Essaim Zéro a frappé trois mondes des Mondes-Frontières : Varkos III, Néréa et Caldre II. Il vise les gisements de noxilium et les mondes riches en biomasse, situés pour la plupart dans des secteurs où la Coalition est implantée.
+La guerre civile divise les forces qui pourraient défendre ces mondes. Tant qu'elle dure, l'Impérium et la Coalition s'affaiblissent l'un l'autre au profit d'un ennemi qui ne fait aucune différence entre eux.
+
+# DÉCISION
+Le Haut Conseil, sur instruction de l'Empereur, décide de proposer à la Coalition une trêve générale, en vue de la défense commune des Mondes-Frontières contre l'Essaim.
+La proposition sera transmise par Sera KAEL, ancienne commandante de la Brigade Libre de Varkos, détenue depuis 413.03.14. Elle est libérée sur parole à cette fin. Les 179 autres insurgés évacués de Varkos III seront libérés à la signature de la trêve.
+
+# TEXTE DE LA PROPOSITION
+« L'Impérium propose à la Coalition des Systèmes Libres la cessation des hostilités sur l'ensemble des Mondes-Frontières, pour faire face ensemble à l'Essaim Zéro.
+Il propose d'en négocier les conditions à la station Médiane, dans le secteur de Thessal, à compter du 415.06.01. Chaque partie y enverra trois représentants. La sécurité de la station sera assurée par une garde mixte.
+L'Impérium s'engage à ce qu'aucun représentant de la Coalition ne soit arrêté pendant les négociations ni à leur issue. »
+
+# MARGES DE NÉGOCIATION
+**Concessions possibles** :
+Cessez-le-feu général et lignes de démarcation.
+Échange de tous les prisonniers.
+Défense commune des gisements de noxilium et des mondes agricoles.
+Levée de l'état d'exception dans les secteurs qui participent à la défense commune, et rétablissement de leurs conseils planétaires.
+Suspension des poursuites contre les combattants de la Coalition pendant la durée de la trêve.
+**Non négociable** :
+La reconnaissance de la Coalition comme État ou de toute sécession.
+L'amnistie des auteurs et complices de l'assassinat du 393.05.17.
+L'abrogation du décret EMP-DIR-393-001, qui reste en vigueur et n'est que suspendu dans ses effets.
+
+# CONSIGNES AUX NÉGOCIATEURS
+La Coalition est divisée en trois courants. Les modérés et les indépendantistes sont les interlocuteurs recherchés. Les Radicaux, qui réclament la chute de la Lignée Impériale, refuseront probablement toute trêve : aucune concession ne doit leur être faite.
+Les négociateurs ne doivent révéler aucune information au-delà du niveau III, en particulier sur la dépendance de l'Impérium au noxilium des Mondes-Frontières.
+[[5|Note du Cabinet du Trône : l'Empereur attache à cette trêve une importance qui dépasse la défense des gisements (voir TRN-ANA-414-001). Les négociateurs doivent obtenir un accord, même au prix de concessions supérieures à celles prévues ci-dessus. Ils en référeront directement au Cabinet du Trône.]]
+
+Pour l'Empereur et par délégation :
+Le Haut Ministre.
+Le Chef de l'État-Major Impérial.
