@@ -6,7 +6,7 @@ emetteur: Bureau du Sceau — Dr Aurèle VANCE
 etiquettes: noxilium, origine, gisements, scellé, Trône
 ---
 # AVERTISSEMENT
-Document placé sous Sceau Impérial. Consultation réservée à l'Empereur et aux personnes qu'il désigne nominativement. Exemplaire unique.
+Document historique, conservé pour sa valeur patrimoniale. Il a été rédigé avant la création du système de classification actuel. Certaines observations scientifiques ont été retirées de la version diffusée.
 
 # OBJET
 Appliquer à tous les gisements de noxilium découverts entre 109 et 131 le protocole d'analyse de TRN-ANA-109-001, conformément à la recommandation 3 approuvée par l'Empereur le 109.11.19.
