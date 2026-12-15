@@ -1,12 +1,16 @@
 ---
 reference: RST-TEC-414-014
 titre: RAPPORT TECHNIQUE — Réacteur au noxilium
-date: 414.06.02
+date: 414.11.05
 emetteur: Corps Scientifique — Division de Recherches
 etiquettes: noxilium, énergie, réacteur, vaisseaux, Corps Scientifique
 ---
 # OBJET
 Fiche de synthèse sur le réacteur au noxilium, source d'énergie principale des vaisseaux, des stations orbitales et des installations au sol de l'Impérium.
+
+# RÉVISIONS
+414.06.02 : création de la fiche.
+414.11.05 : révision. Ajout des notes de fin de document.
 
 # DESCRIPTION
 Le réacteur au noxilium assemble un grand nombre de cellules, dérivées de la pile au noxilium, dans une enceinte de confinement blindée. Un système de pilotage stimule les cellules par groupes successifs, pour délivrer une puissance continue et stable.
@@ -18,7 +22,7 @@ Les cellules sont disposées en rangées dans des compartiments séparés par de
 
 # FONCTIONNEMENT
 Le réacteur ne s'arrête jamais complètement : les cellules épuisées sont retirées et remplacées par rangées, pendant que les autres continuent de fonctionner. Un RN-V de croiseur consomme environ 3 000 cellules par an en service normal.
-Le réacteur fournit aussi l'énergie des systèmes anti-gravité. Sans lui, aucun vaisseau de plus de quelques tonnes ne pourrait quitter le sol d'une planète.
+Le réacteur fournit aussi l'énergie des systèmes anti-gravité. Sans lui, un vaisseau moderne ne pourrait ni alimenter son AGS, ni se poser sur une planète sans infrastructure.
 
 # SÉCURITÉ
 Le risque principal est la décharge en cascade : une cellule qui se rompt libère brutalement son énergie, qui peut faire céder les cellules voisines. Les cloisons de confinement limitent ce risque à un seul compartiment.
