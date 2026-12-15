@@ -1,0 +1,55 @@
+---
+reference: TRN-ANA-001-007
+titre: ÉTUDE — Histoire de la guerre d'unification — Version intégrale
+date: 001.02.11
+emetteur: Chancellerie impériale — Bureau historique — Archiviste Selma ODRANE
+etiquettes: unification, histoire, fondation, Valen Ier, Ganymède, scellé, Trône
+---
+# AVERTISSEMENT
+Document placé sous Sceau Impérial. Consultation réservée à l'Empereur et aux personnes qu'il désigne nominativement.
+Note des Archives du Trône : ce document est la source de l'histoire publique EMP-ANA-003-001. Par décision du deuxième Empereur (031.06.04), la copie publique a été volontairement dégradée pour effacer les passages ci-dessous marqués d'un astérisque (*).
+
+# OBJET
+Histoire complète de la guerre d'unification (14 av. E.I. à 1 E.I., soit 2211-2224 du calendrier humain), rédigée sur ordre de l'Empereur Valen Ier, à partir des archives des quatre puissances et des témoignages de ses officiers.
+
+# LES ORIGINES
+Au début du XXIIIe siècle, l'Humanité occupe le système solaire sans former un seul peuple. Quatre puissances se le partagent :
+**L'Union Terrienne**, maîtresse de la Terre et de la Lune.
+**La République de Mars**, la plus jeune et la plus militarisée.
+**La Ligue de la Ceinture**, qui tient les mines d'astéroïdes et le commerce de la glace, seule source d'eau des stations.
+**Les Colonies joviennes**, réparties sur les lunes de Jupiter et de Saturne, dont Ganymède est la capitale.
+En 2209, la crise dite « de l'Hiver Sec » coupe le ravitaillement en eau de la Ceinture pendant 14 mois. L'Union Terrienne, qui contrôle les routes, en est tenue pour responsable.
+
+# LA GUERRE
+**Première phase (2211-2214).** La guerre éclate entre la Ligue de la Ceinture et l'Union Terrienne après la destruction du convoi Perséphone et de ses 1 200 passagers. La République de Mars entre en guerre aux côtés de la Ligue en 2212.
+État des forces au début du conflit : l'Union aligne la plus grande flotte et la plus grande population. Mars dispose de l'armée la mieux entraînée. La Ligue contrôle l'eau. Les Colonies joviennes restent neutres.
+**Deuxième phase (2215-2219).** Après la mort de l'état-major martien à la bataille de Phobos, un jeune officier martien, Valen KASRETH, prend le commandement des forces de Mars et de la Ligue. Il propose pour la première fois l'idée d'un seul gouvernement pour toute l'Humanité.
+Le ralliement des Colonies joviennes, en 2217, est obtenu par la Charte des Lunes : KASRETH leur promet une large autonomie dans l'Humanité unifiée. (*)
+**Troisième phase (2220-2224).** Siège de la Lune en 2220 et 2221. L'Union perd la Lune, mais ses dernières forces lancent une contre-offensive et s'emparent de Ganymède en 2222. Elles s'y retranchent au milieu de 2,4 millions de civils joviens et refusent de se rendre.
+Après huit mois de siège sans issue, KASRETH ordonne l'emploi de l'arme à fusion sur Ganymède, le 2223.11.09. La garnison de l'Union est anéantie. La plupart des civils périssent avec elle. (*)
+Dans son ordre du jour du lendemain, KASRETH écrit : « Ce que nous avons fait à Ganymède, aucun humain ne doit plus jamais le faire à d'autres humains. Que cela ne se reproduise jamais plus. » (*)
+
+# LA FIN DE LA GUERRE
+Sous le choc de Ganymède, l'Union Terrienne capitule. La reddition est signée à Tycho, sur la Lune, le 2224.02.20.
+Le même jour, les quatre puissances prêtent le serment de Tycho. Elles renoncent à jamais à la guerre entre humains et à l'emploi d'armes de destruction massive contre une population humaine.
+L'autonomie promise aux Colonies joviennes par la Charte des Lunes n'est pas accordée. Les survivants de Ganymède s'y opposent ; leurs représentants sont écartés du gouvernement de transition. (*)
+
+# LA FONDATION
+Le 01.01.2225, devenu le premier jour de l'an 1 de l'Ère Impériale, Valen KASRETH est couronné Empereur de l'Humanité sous le nom de Valen Ier. Il proclame l'Impérium humain, « un seul peuple, une seule destinée, un seul Empereur ».
+La légende officielle retient que l'unité a été obtenue par le serment de Tycho. Elle ne dit rien de Ganymède. (*)
+
+# BILAN
+Pertes militaires : 412 000 morts.
+Pertes civiles : environ 9 millions de morts, dont 2,1 millions sur Ganymède. (*)
+Population de Ganymède avant l'arme à fusion : 2,4 millions. Après : environ 310 000. (*)
+
+# APPRÉCIATION
+L'Impérium est né de deux actes : un serment de paix et un massacre. Le second a rendu le premier possible.
+L'Humanité unifiée repose sur la promesse qu'une telle chose n'arrivera jamais plus. Elle repose aussi sur une promesse non tenue, faite aux Colonies joviennes. (*)
+
+# DÉCISION IMPÉRIALE
+Annotation manuscrite de Valen Ier, portée en marge du document le 001.02.20 :
+« Vu. Ce document ne sera pas publié de mon vivant. Il ne sera pas détruit non plus. Que l'on sache un jour ce que l'unité a coûté. Pas maintenant. »
+
+# DIFFUSION
+Exemplaire unique, conservé aux Archives du Trône.
