@@ -1,0 +1,47 @@
+---
+reference: EMP-MIS-102-004
+titre: COMPTE RENDU DE MISSION — Prospection minière — Primeterre, canyon d'Arvel
+date: 102.05.19
+emetteur: Administration coloniale de Primeterre — Service de prospection — Dr Ilse MARAN
+etiquettes: noxilium, découverte, Primeterre, prospection, historique
+---
+# AVERTISSEMENT
+Document historique, conservé pour sa valeur patrimoniale. Il a été rédigé avant la création des Forces armées et du système de classification actuel. Certaines observations scientifiques ont été retirées de la version diffusée.
+
+# OBJET
+Compte rendu de la mission de prospection n° 4 de l'an 102, menée dans le canyon d'Arvel, à 340 km au sud de la colonie principale de Primeterre, du 102.04.02 au 102.05.14.
+Objectif initial : recenser les gisements de fer et de métaux rares dégagés par l'effondrement de la falaise ouest, survenu à l'hiver 101.
+
+# ÉQUIPE
+Dr Ilse MARAN, géologue en chef.
+Tomas REYL et Anouk VEDRE, prospecteurs.
+Basile HOST, technicien.
+Deux pilotes de transport.
+
+# DÉROULEMENT
+**102.04.02 à 102.04.17.** Relevés de la falaise effondrée. Gisement de fer de bonne qualité, conforme aux attentes.
+**102.04.18.** Anouk VEDRE signale, dans une poche de la roche mise à nu, des cristaux sombres d'une couleur inconnue, entre le violet et le noir. Une quarantaine sont dégagés, de 1 à 12 cm.
+**102.04.19, nuit.** Les cristaux rangés près du générateur du camp émettent une faible lueur violette. Elle disparaît quand le générateur est arrêté et reprend quand il est relancé.
+**102.04.23.** En tentant de prélever un échantillon au marteau, Tomas REYL fend un cristal. Celui-ci libère une décharge brutale, accompagnée d'un éclair violet. Tomas REYL est projeté au sol et brûlé aux deux mains. Il est évacué vers la colonie le lendemain.
+**102.04.24 à 102.05.14.** Le prélèvement des cristaux est suspendu. L'équipe se limite à la cartographie de la poche et à la mesure des cristaux restés intacts.
+
+# OBSERVATIONS
+**Aspect.** Cristaux réguliers, d'une netteté inhabituelle. Densité élevée. Aucun minéral connu ne leur ressemble.
+**Lueur.** Elle n'apparaît qu'à proximité d'un appareil électrique en fonctionnement. Les cristaux semblent réagir aux champs électriques.
+**Énergie.** La décharge du 102.04.23 a libéré une énergie sans rapport avec la taille du cristal, environ 4 cm. Hypothèse : le cristal contient une énergie emmagasinée, libérée par la rupture.
+[[5|**Âge.** Les cristaux paraissent plus anciens que la roche qui les entoure, ce qui n'a pas de sens géologique. Observation à vérifier en laboratoire.]]
+
+# DÉNOMINATION
+Le Dr MARAN propose de nommer ce minéral **noxilium**, du latin nox, « la nuit », en raison de sa couleur sombre et de la lueur qu'il émet dans l'obscurité.
+
+# RECOMMANDATIONS
+1. Transférer les cristaux intacts au laboratoire de la colonie, dans des caisses isolées de tout appareil électrique.
+2. Interdire toute manipulation des cristaux avec des outils de frappe.
+3. Étudier en priorité la nature de l'énergie libérée lors de la rupture. Si elle peut être contrôlée, elle pourrait servir de source d'énergie.
+4. Prospecter le reste du canyon à la recherche d'autres poches.
+
+# SUITES
+Les cristaux ont été transférés au laboratoire de Primeterre le 102.05.20. Leurs propriétés énergétiques ont été décrites en 109 (voir EMP-TEC-414-012).
+Tomas REYL a gardé des séquelles aux mains. Il a été le premier blessé du noxilium.
+
+Dr Ilse MARAN, géologue en chef, Service de prospection de Primeterre.
